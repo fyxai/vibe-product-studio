@@ -5,117 +5,117 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1502,
+  "total_found": 1503,
   "items": [
     {
-      "id": 164140756,
-      "full_name": "files-community/Files",
-      "html_url": "https://github.com/files-community/Files",
-      "description": "A modern file manager that helps users organize their files and folders.",
-      "stars": 47114,
-      "forks": 3078,
-      "language": "C#",
-      "pushed_at": "2026-12-10T02:05:51Z",
-      "updated_at": "2026-12-10T02:14:17Z"
+      "id": 939207877,
+      "full_name": "mg-chao/snow-shot",
+      "html_url": "https://github.com/mg-chao/snow-shot",
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "stars": 8537,
+      "forks": 583,
+      "language": "C++",
+      "pushed_at": "2026-12-10T18:37:27Z",
+      "updated_at": "2026-12-10T18:28:28Z"
     },
     {
-      "id": 15315789,
-      "full_name": "Wox-launcher/Wox",
-      "html_url": "https://github.com/Wox-launcher/Wox",
-      "description": "A cross-platform launcher that simply works",
-      "stars": 27766,
-      "forks": 2457,
-      "language": "Go",
-      "pushed_at": "2026-12-10T01:14:34Z",
-      "updated_at": "2026-12-10T01:01:34Z"
-    },
-    {
-      "id": 1110782890,
-      "full_name": "YishenTu/claudian",
-      "html_url": "https://github.com/YishenTu/claudian",
-      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16241,
-      "forks": 1135,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-10T02:25:15Z",
-      "updated_at": "2026-12-10T01:57:36Z"
-    },
-    {
-      "id": 606031950,
-      "full_name": "rockbenben/ChatGPT-Shortcut",
-      "html_url": "https://github.com/rockbenben/ChatGPT-Shortcut",
-      "description": "Stop writing prompts from scratch — a searchable prompt library for ChatGPT, Claude, Gemini and Cursor · Русский 한국어 العربية हिन्दी ไทย ｜ 别再从头写提示词：现成的拿来就用，好用的收进自己的库",
-      "stars": 9022,
-      "forks": 982,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-10T02:08:09Z",
-      "updated_at": "2026-12-10T01:28:23Z"
-    },
-    {
-      "id": 189829392,
-      "full_name": "ever-co/gauzy",
-      "html_url": "https://github.com/ever-co/gauzy",
-      "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
-      "stars": 8936,
-      "forks": 1373,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-10T02:24:39Z",
-      "updated_at": "2026-12-09T14:16:11Z"
+      "id": 11512043,
+      "full_name": "tasks/tasks",
+      "html_url": "https://github.com/tasks/tasks",
+      "description": "Bringing Astrid Tasks back from the dead",
+      "stars": 5864,
+      "forks": 693,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-10T18:25:42Z",
+      "updated_at": "2026-12-10T15:12:15Z"
     },
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 5390,
-      "forks": 335,
+      "stars": 5700,
+      "forks": 363,
       "language": "Rust",
-      "pushed_at": "2026-12-10T02:18:08Z",
-      "updated_at": "2026-12-10T02:18:55Z"
+      "pushed_at": "2026-12-10T18:19:31Z",
+      "updated_at": "2026-12-10T18:56:20Z"
     },
     {
-      "id": 1443805845,
-      "full_name": "Renly1994/xiaotang-daozai",
-      "html_url": "https://github.com/Renly1994/xiaotang-daozai",
-      "description": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
-      "stars": 2526,
-      "forks": 384,
+      "id": 1426181476,
+      "full_name": "oinkvm/oink",
+      "html_url": "https://github.com/oinkvm/oink",
+      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
+      "stars": 4172,
+      "forks": 371,
       "language": "Rust",
-      "pushed_at": "2026-12-10T01:58:03Z",
-      "updated_at": "2026-12-10T02:18:26Z"
+      "pushed_at": "2026-12-10T18:22:07Z",
+      "updated_at": "2026-12-10T18:35:54Z"
+    },
+    {
+      "id": 19825320,
+      "full_name": "git-town/git-town",
+      "html_url": "https://github.com/git-town/git-town",
+      "description": "Git branches made easy",
+      "stars": 3411,
+      "forks": 178,
+      "language": "Gherkin",
+      "pushed_at": "2026-12-10T18:24:36Z",
+      "updated_at": "2026-12-08T07:10:53Z"
     },
     {
       "id": 1148683593,
       "full_name": "eval-exec/neomacs",
       "html_url": "https://github.com/eval-exec/neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1867,
-      "forks": 80,
+      "stars": 1870,
+      "forks": 81,
       "language": "Rust",
-      "pushed_at": "2026-12-10T02:03:33Z",
-      "updated_at": "2026-12-09T23:58:53Z"
+      "pushed_at": "2026-12-10T18:32:44Z",
+      "updated_at": "2026-12-10T18:58:33Z"
     },
     {
-      "id": 1109341946,
-      "full_name": "asheshgoplani/agent-deck",
-      "html_url": "https://github.com/asheshgoplani/agent-deck",
-      "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
-      "stars": 1382,
-      "forks": 247,
-      "language": "Go",
-      "pushed_at": "2026-12-10T01:44:48Z",
-      "updated_at": "2026-12-10T00:43:34Z"
+      "id": 1144946140,
+      "full_name": "mohitagw15856/pm-claude-skills",
+      "html_url": "https://github.com/mohitagw15856/pm-claude-skills",
+      "description": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+      "stars": 1664,
+      "forks": 304,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-10T19:04:06Z",
+      "updated_at": "2026-12-10T19:12:43Z"
     },
     {
-      "id": 195219873,
-      "full_name": "leafOfTree/WindowTabs",
-      "html_url": "https://github.com/leafOfTree/WindowTabs",
-      "description": "Browser-style tabs for your desktop windows.",
-      "stars": 1058,
-      "forks": 94,
-      "language": "F#",
-      "pushed_at": "2026-12-10T01:28:12Z",
-      "updated_at": "2026-12-09T17:49:34Z"
+      "id": 1111053300,
+      "full_name": "yuzeguitarist/Deck",
+      "html_url": "https://github.com/yuzeguitarist/Deck",
+      "description": "Deck is a modern, native, privacy-first clipboard manager for macOS.",
+      "stars": 1541,
+      "forks": 54,
+      "language": "Swift",
+      "pushed_at": "2026-12-10T19:10:56Z",
+      "updated_at": "2026-12-10T18:30:42Z"
+    },
+    {
+      "id": 1243160351,
+      "full_name": "liliu-z/stashbase",
+      "html_url": "https://github.com/liliu-z/stashbase",
+      "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
+      "stars": 1481,
+      "forks": 53,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-10T18:12:11Z",
+      "updated_at": "2026-12-10T13:45:47Z"
+    },
+    {
+      "id": 1116772709,
+      "full_name": "nostacks/ekphos",
+      "html_url": "https://github.com/nostacks/ekphos",
+      "description": "A lightweight, fast, terminal-based markdown research tool inspired by Obsidian",
+      "stars": 1078,
+      "forks": 49,
+      "language": "Rust",
+      "pushed_at": "2026-12-10T18:06:51Z",
+      "updated_at": "2026-12-08T13:55:10Z"
     },
     {
       "id": 591995344,
@@ -125,52 +125,52 @@
       "stars": 914,
       "forks": 95,
       "language": "Python",
-      "pushed_at": "2026-12-10T02:05:45Z",
-      "updated_at": "2026-12-10T02:15:13Z"
+      "pushed_at": "2026-12-10T18:57:46Z",
+      "updated_at": "2026-12-10T18:13:02Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 629,
-      "forks": 67,
+      "stars": 691,
+      "forks": 69,
       "language": "TypeScript",
-      "pushed_at": "2026-12-10T02:23:11Z",
-      "updated_at": "2026-12-10T02:22:39Z"
-    },
-    {
-      "id": 1332399543,
-      "full_name": "JiangNanGenius/floe-agent",
-      "html_url": "https://github.com/JiangNanGenius/floe-agent",
-      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
-      "stars": 624,
-      "forks": 87,
-      "language": "Swift",
-      "pushed_at": "2026-12-10T01:43:50Z",
-      "updated_at": "2026-12-10T02:10:49Z"
+      "pushed_at": "2026-12-10T19:14:00Z",
+      "updated_at": "2026-12-10T16:34:19Z"
     },
     {
       "id": 1133241492,
       "full_name": "gnoviawan/troupe",
       "html_url": "https://github.com/gnoviawan/troupe",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 403,
-      "forks": 73,
+      "stars": 409,
+      "forks": 74,
       "language": "Rust",
-      "pushed_at": "2026-12-10T02:23:45Z",
-      "updated_at": "2026-12-10T01:25:25Z"
+      "pushed_at": "2026-12-10T18:58:13Z",
+      "updated_at": "2026-12-10T18:30:35Z"
     },
     {
       "id": 1423627652,
       "full_name": "AlienTechSoftware/notecraft",
       "html_url": "https://github.com/AlienTechSoftware/notecraft",
       "description": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
-      "stars": 335,
-      "forks": 51,
+      "stars": 351,
+      "forks": 57,
       "language": "Rust",
-      "pushed_at": "2026-12-10T01:54:08Z",
-      "updated_at": "2026-12-10T00:03:41Z"
+      "pushed_at": "2026-12-10T19:08:04Z",
+      "updated_at": "2026-12-10T18:26:34Z"
+    },
+    {
+      "id": 1264434310,
+      "full_name": "Changan-Su/Forsion",
+      "html_url": "https://github.com/Changan-Su/Forsion",
+      "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
+      "stars": 233,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-10T18:40:27Z",
+      "updated_at": "2026-12-08T17:49:49Z"
     }
   ]
 }
