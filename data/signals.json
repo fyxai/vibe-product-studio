@@ -5,172 +5,172 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1521,
+  "total_found": 1542,
   "items": [
     {
-      "id": 1136590548,
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 322860,
-      "forks": 47244,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-14T19:30:15Z",
-      "updated_at": "2026-12-14T20:23:50Z"
+      "id": 1284153858,
+      "full_name": "abue-ammar/tinycast",
+      "html_url": "https://github.com/abue-ammar/tinycast",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "stars": 10470,
+      "forks": 682,
+      "language": "Swift",
+      "pushed_at": "2026-12-15T18:16:47Z",
+      "updated_at": "2026-12-15T17:41:01Z"
     },
     {
-      "id": 164140756,
-      "full_name": "files-community/Files",
-      "html_url": "https://github.com/files-community/Files",
-      "description": "A modern file manager that helps users organize their files and folders.",
-      "stars": 47267,
-      "forks": 3083,
-      "language": "C#",
-      "pushed_at": "2026-12-14T20:14:50Z",
-      "updated_at": "2026-12-14T20:24:50Z"
-    },
-    {
-      "id": 343078060,
-      "full_name": "lissy93/dashy",
-      "html_url": "https://github.com/lissy93/dashy",
-      "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
-      "stars": 27215,
-      "forks": 1990,
-      "language": "Vue",
-      "pushed_at": "2026-12-14T20:08:04Z",
-      "updated_at": "2026-12-14T14:05:11Z"
-    },
-    {
-      "id": 916009087,
-      "full_name": "rowboatlabs/rowboat",
-      "html_url": "https://github.com/rowboatlabs/rowboat",
-      "description": "Your agent team, in one group chat.",
-      "stars": 18378,
-      "forks": 1849,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-14T19:54:54Z",
-      "updated_at": "2026-12-14T20:07:32Z"
-    },
-    {
-      "id": 1449695486,
-      "full_name": "gelenmedya/rustyfiles",
-      "html_url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 10308,
-      "forks": 596,
-      "language": "Rust",
-      "pushed_at": "2026-12-14T20:13:10Z",
-      "updated_at": "2026-12-14T20:25:35Z"
+      "id": 418086942,
+      "full_name": "plainhub/plain-app",
+      "html_url": "https://github.com/plainhub/plain-app",
+      "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+      "stars": 7398,
+      "forks": 461,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-15T17:34:28Z",
+      "updated_at": "2026-12-15T18:18:02Z"
     },
     {
       "id": 897595329,
       "full_name": "basicmachines-co/basic-memory",
       "html_url": "https://github.com/basicmachines-co/basic-memory",
       "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
-      "stars": 4944,
+      "stars": 4953,
       "forks": 409,
       "language": "Python",
-      "pushed_at": "2026-12-14T19:54:55Z",
-      "updated_at": "2026-12-14T20:03:52Z"
+      "pushed_at": "2026-12-15T18:01:59Z",
+      "updated_at": "2026-12-15T18:01:57Z"
+    },
+    {
+      "id": 993148803,
+      "full_name": "Dpro-at/Girru",
+      "html_url": "https://github.com/Dpro-at/Girru",
+      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
+      "stars": 2475,
+      "forks": 99,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T17:23:56Z",
+      "updated_at": "2026-12-15T17:55:42Z"
+    },
+    {
+      "id": 323279421,
+      "full_name": "LinwoodDev/Butterfly",
+      "html_url": "https://github.com/LinwoodDev/Butterfly",
+      "description": "🎨 Powerful, minimalistic, cross-platform, opensource note-taking app",
+      "stars": 2150,
+      "forks": 168,
+      "language": "Dart",
+      "pushed_at": "2026-12-15T18:00:38Z",
+      "updated_at": "2026-12-15T12:55:20Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1535,
-      "forks": 150,
+      "stars": 1563,
+      "forks": 155,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14T20:13:25Z",
-      "updated_at": "2026-12-14T20:19:22Z"
+      "pushed_at": "2026-12-15T18:17:49Z",
+      "updated_at": "2026-12-15T17:56:19Z"
     },
     {
       "id": 1243160351,
       "full_name": "liliu-z/stashbase",
       "html_url": "https://github.com/liliu-z/stashbase",
       "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
-      "stars": 1507,
+      "stars": 1510,
       "forks": 55,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14T19:44:06Z",
-      "updated_at": "2026-12-14T17:54:09Z"
+      "pushed_at": "2026-12-15T17:22:11Z",
+      "updated_at": "2026-12-15T15:46:52Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1128,
-      "forks": 100,
+      "stars": 1214,
+      "forks": 102,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14T20:13:04Z",
-      "updated_at": "2026-12-14T19:18:52Z"
-    },
-    {
-      "id": 1486826869,
-      "full_name": "Rover1218/PixelPerch",
-      "html_url": "https://github.com/Rover1218/PixelPerch",
-      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-      "stars": 975,
-      "forks": 79,
-      "language": "Rust",
-      "pushed_at": "2026-12-14T19:38:07Z",
-      "updated_at": "2026-12-14T20:25:48Z"
+      "pushed_at": "2026-12-15T18:24:41Z",
+      "updated_at": "2026-12-15T17:44:27Z"
     },
     {
       "id": 1465885819,
       "full_name": "nimbra-mail/desktop",
       "html_url": "https://github.com/nimbra-mail/desktop",
       "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 823,
-      "forks": 52,
+      "stars": 937,
+      "forks": 57,
       "language": "Rust",
-      "pushed_at": "2026-12-14T20:05:47Z",
-      "updated_at": "2026-12-14T20:16:20Z"
+      "pushed_at": "2026-12-15T17:23:26Z",
+      "updated_at": "2026-12-15T18:17:27Z"
+    },
+    {
+      "id": 1319581450,
+      "full_name": "ganeshmshetty/openclip",
+      "html_url": "https://github.com/ganeshmshetty/openclip",
+      "description": "A fast, macOS text action popup for running custom scripts, AI actions, and extensible workflows on selected text.",
+      "stars": 917,
+      "forks": 61,
+      "language": "Swift",
+      "pushed_at": "2026-12-15T17:55:19Z",
+      "updated_at": "2026-12-15T17:10:56Z"
     },
     {
       "id": 1332399543,
       "full_name": "JiangNanGenius/floe-agent",
       "html_url": "https://github.com/JiangNanGenius/floe-agent",
       "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
-      "stars": 650,
-      "forks": 90,
+      "stars": 613,
+      "forks": 86,
       "language": "Swift",
-      "pushed_at": "2026-12-14T19:25:22Z",
-      "updated_at": "2026-12-14T18:22:00Z"
+      "pushed_at": "2026-12-15T18:25:12Z",
+      "updated_at": "2026-12-15T17:31:49Z"
     },
     {
-      "id": 1423627652,
-      "full_name": "AlienTechSoftware/notecraft",
-      "html_url": "https://github.com/AlienTechSoftware/notecraft",
-      "description": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
-      "stars": 459,
-      "forks": 72,
-      "language": "Rust",
-      "pushed_at": "2026-12-14T20:25:09Z",
-      "updated_at": "2026-12-14T19:53:34Z"
+      "id": 1035658478,
+      "full_name": "Bahaaio/pomo",
+      "html_url": "https://github.com/Bahaaio/pomo",
+      "description": "Customizable TUI Pomodoro timer with ASCII art, progress bar, desktop notifications, and productivity statistics.",
+      "stars": 548,
+      "forks": 29,
+      "language": "Go",
+      "pushed_at": "2026-12-15T18:04:46Z",
+      "updated_at": "2026-12-15T07:53:17Z"
     },
     {
-      "id": 1133241492,
-      "full_name": "gnoviawan/troupe",
-      "html_url": "https://github.com/gnoviawan/troupe",
-      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 420,
-      "forks": 77,
-      "language": "Rust",
-      "pushed_at": "2026-12-14T20:22:22Z",
-      "updated_at": "2026-12-14T04:52:34Z"
+      "id": 1234381241,
+      "full_name": "Priyanshu-byte-coder/devtrack",
+      "html_url": "https://github.com/Priyanshu-byte-coder/devtrack",
+      "description": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.",
+      "stars": 434,
+      "forks": 777,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T17:42:17Z",
+      "updated_at": "2026-12-15T17:39:25Z"
     },
     {
       "id": 1351541578,
       "full_name": "ysalitrynskyi/stedding-browser",
       "html_url": "https://github.com/ysalitrynskyi/stedding-browser",
       "description": "Open-source Arc-style browser built on Chromium: sidebar with vertical tabs, Spaces, folders, pinned tabs, split view, a command bar, one-click import from Arc. macOS, Windows and Linux. No telemetry.",
-      "stars": 265,
+      "stars": 269,
       "forks": 9,
       "language": "HTML",
-      "pushed_at": "2026-12-14T19:29:58Z",
-      "updated_at": "2026-12-14T19:42:20Z"
+      "pushed_at": "2026-12-15T18:24:09Z",
+      "updated_at": "2026-12-15T15:33:39Z"
+    },
+    {
+      "id": 1140929355,
+      "full_name": "krelltunez/dayGLANCE",
+      "html_url": "https://github.com/krelltunez/dayGLANCE",
+      "description": "Your day, at a glance",
+      "stars": 208,
+      "forks": 23,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-15T17:29:47Z",
+      "updated_at": "2026-12-14T11:53:42Z"
     }
   ]
 }
