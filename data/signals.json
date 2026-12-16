@@ -5,139 +5,161 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1546,
+  "total_found": 1544,
   "items": [
     {
       "id": 291137,
       "full_name": "ohmyzsh/ohmyzsh",
       "html_url": "https://github.com/ohmyzsh/ohmyzsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "stars": 191245,
-      "forks": 26857,
+      "stars": 191254,
+      "forks": 26856,
       "language": "Shell",
-      "pushed_at": "2026-12-16T08:37:34Z",
-      "updated_at": "2026-12-16T08:45:46Z"
-    },
-    {
-      "id": 1139971460,
-      "full_name": "rtk-ai/rtk",
-      "html_url": "https://github.com/rtk-ai/rtk",
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90046,
-      "forks": 5844,
-      "language": "Rust",
-      "pushed_at": "2026-12-16T08:43:53Z",
-      "updated_at": "2026-12-16T09:02:05Z"
-    },
-    {
-      "id": 78243781,
-      "full_name": "super-productivity/super-productivity",
-      "html_url": "https://github.com/super-productivity/super-productivity",
-      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
-      "stars": 24668,
-      "forks": 2477,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-16T08:51:22Z",
-      "updated_at": "2026-12-16T09:00:35Z"
-    },
-    {
-      "id": 1110782890,
-      "full_name": "YishenTu/claudian",
-      "html_url": "https://github.com/YishenTu/claudian",
-      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16295,
-      "forks": 1138,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-16T08:42:32Z",
-      "updated_at": "2026-12-16T08:51:53Z"
+      "pushed_at": "2026-12-16T20:10:07Z",
+      "updated_at": "2026-12-16T20:21:31Z"
     },
     {
       "id": 353775942,
       "full_name": "streetwriters/notesnook",
       "html_url": "https://github.com/streetwriters/notesnook",
       "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
-      "stars": 15071,
+      "stars": 15076,
       "forks": 1063,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16T08:52:42Z",
-      "updated_at": "2026-12-16T05:38:50Z"
+      "pushed_at": "2026-12-16T20:42:41Z",
+      "updated_at": "2026-12-16T19:19:02Z"
     },
     {
-      "id": 1449695486,
-      "full_name": "gelenmedya/rustyfiles",
-      "html_url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 12289,
-      "forks": 728,
+      "id": 592882602,
+      "full_name": "mrkai77/Loop",
+      "html_url": "https://github.com/mrkai77/Loop",
+      "description": "Window management made elegant.",
+      "stars": 12138,
+      "forks": 294,
+      "language": "Swift",
+      "pushed_at": "2026-12-16T19:47:39Z",
+      "updated_at": "2026-12-16T15:12:59Z"
+    },
+    {
+      "id": 1284153858,
+      "full_name": "abue-ammar/tinycast",
+      "html_url": "https://github.com/abue-ammar/tinycast",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "stars": 10501,
+      "forks": 686,
+      "language": "Swift",
+      "pushed_at": "2026-12-16T20:37:24Z",
+      "updated_at": "2026-12-16T20:22:39Z"
+    },
+    {
+      "id": 939207877,
+      "full_name": "mg-chao/snow-shot",
+      "html_url": "https://github.com/mg-chao/snow-shot",
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "stars": 8859,
+      "forks": 599,
+      "language": "C++",
+      "pushed_at": "2026-12-16T20:19:52Z",
+      "updated_at": "2026-12-16T19:10:16Z"
+    },
+    {
+      "id": 897595329,
+      "full_name": "basicmachines-co/basic-memory",
+      "html_url": "https://github.com/basicmachines-co/basic-memory",
+      "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
+      "stars": 4975,
+      "forks": 412,
+      "language": "Python",
+      "pushed_at": "2026-12-16T20:15:55Z",
+      "updated_at": "2026-12-16T19:05:42Z"
+    },
+    {
+      "id": 993148803,
+      "full_name": "Dpro-at/Girru",
+      "html_url": "https://github.com/Dpro-at/Girru",
+      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
+      "stars": 2471,
+      "forks": 101,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-16T20:41:39Z",
+      "updated_at": "2026-12-16T14:05:43Z"
+    },
+    {
+      "id": 1488346047,
+      "full_name": "erkamyaman/sleepytoken",
+      "html_url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 2009,
+      "forks": 197,
       "language": "Rust",
-      "pushed_at": "2026-12-16T08:57:32Z",
-      "updated_at": "2026-12-16T09:05:10Z"
+      "pushed_at": "2026-12-16T20:36:50Z",
+      "updated_at": "2026-12-16T20:44:06Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1580,
-      "forks": 157,
+      "stars": 1597,
+      "forks": 160,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16T08:56:46Z",
-      "updated_at": "2026-12-16T08:02:26Z"
+      "pushed_at": "2026-12-16T20:46:37Z",
+      "updated_at": "2026-12-16T20:44:32Z"
     },
     {
-      "id": 1433111563,
-      "full_name": "emanuele-em/kanzo",
-      "html_url": "https://github.com/emanuele-em/kanzo",
-      "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
-      "stars": 1496,
-      "forks": 145,
+      "id": 1427352205,
+      "full_name": "KettuAI/Kettu",
+      "html_url": "https://github.com/KettuAI/Kettu",
+      "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "stars": 1332,
+      "forks": 108,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-16T20:42:11Z",
+      "updated_at": "2026-12-16T20:43:57Z"
+    },
+    {
+      "id": 1311664525,
+      "full_name": "KitionAI/kition",
+      "html_url": "https://github.com/KitionAI/kition",
+      "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+      "stars": 897,
+      "forks": 56,
       "language": "Rust",
-      "pushed_at": "2026-12-16T08:34:43Z",
-      "updated_at": "2026-12-16T03:22:12Z"
+      "pushed_at": "2026-12-16T20:34:26Z",
+      "updated_at": "2026-12-16T16:28:20Z"
     },
     {
-      "id": 195219873,
-      "full_name": "leafOfTree/WindowTabs",
-      "html_url": "https://github.com/leafOfTree/WindowTabs",
-      "description": "Browser-style tabs for your desktop windows.",
-      "stars": 1066,
-      "forks": 94,
-      "language": "F#",
-      "pushed_at": "2026-12-16T09:00:50Z",
-      "updated_at": "2026-12-16T08:51:21Z"
-    },
-    {
-      "id": 591995344,
-      "full_name": "rush86999/atom",
-      "html_url": "https://github.com/rush86999/atom",
-      "description": "Self-hosted AI employees and workflow automation for business operations. Teach agents your rules, review their sources, and approve actions.",
-      "stars": 915,
-      "forks": 95,
-      "language": "Python",
-      "pushed_at": "2026-12-16T09:04:05Z",
-      "updated_at": "2026-12-15T06:53:20Z"
-    },
-    {
-      "id": 1080441761,
-      "full_name": "karanb192/awesome-claude-skills",
-      "html_url": "https://github.com/karanb192/awesome-claude-skills",
-      "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
-      "stars": 627,
-      "forks": 851,
-      "language": "Unknown",
-      "pushed_at": "2026-12-16T09:01:46Z",
-      "updated_at": "2026-12-16T06:39:54Z"
-    },
-    {
-      "id": 1281898617,
-      "full_name": "qpst4/XGesture",
-      "html_url": "https://github.com/qpst4/XGesture",
-      "description": "The ultimate open-source Android gesture & one-hand navigation suite. An all-in-one OHO+ (One Hand Operation+), FooView & Quick Cursor alternative with offline OCR and Shizuku.",
-      "stars": 448,
-      "forks": 34,
+      "id": 846156986,
+      "full_name": "GeorgeClensy/Escape-Launcher",
+      "html_url": "https://github.com/GeorgeClensy/Escape-Launcher",
+      "description": "A minimalist android launcher to help you quit your phone addiction",
+      "stars": 501,
+      "forks": 63,
       "language": "Kotlin",
-      "pushed_at": "2026-12-16T08:49:23Z",
-      "updated_at": "2026-12-16T08:50:09Z"
+      "pushed_at": "2026-12-16T19:59:39Z",
+      "updated_at": "2026-12-16T16:45:19Z"
+    },
+    {
+      "id": 1288180765,
+      "full_name": "KiwiCanopy/KiwiDesk",
+      "html_url": "https://github.com/KiwiCanopy/KiwiDesk",
+      "description": "Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility only, never SIP.",
+      "stars": 310,
+      "forks": 8,
+      "language": "Swift",
+      "pushed_at": "2026-12-16T20:43:12Z",
+      "updated_at": "2026-12-15T05:25:03Z"
+    },
+    {
+      "id": 1264434310,
+      "full_name": "Changan-Su/Forsion",
+      "html_url": "https://github.com/Changan-Su/Forsion",
+      "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
+      "stars": 239,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-16T20:21:02Z",
+      "updated_at": "2026-12-16T07:15:25Z"
     },
     {
       "id": 1165269890,
@@ -147,30 +169,8 @@
       "stars": 137,
       "forks": 13,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16T08:49:48Z",
+      "pushed_at": "2026-12-16T20:45:28Z",
       "updated_at": "2026-12-15T06:32:03Z"
-    },
-    {
-      "id": 1466747904,
-      "full_name": "chongyangzhang92-hub/codex-go",
-      "html_url": "https://github.com/chongyangzhang92-hub/codex-go",
-      "description": "codex go brings Codex CLI to Android phones and runs app tasks on virtual screens. Independently published by Chongyang. | 把 Codex 搬进手机，用虚拟屏执行跨应用任务。重阳独立发行。",
-      "stars": 134,
-      "forks": 5,
-      "language": "Kotlin",
-      "pushed_at": "2026-12-16T08:38:49Z",
-      "updated_at": "2026-12-16T07:39:53Z"
-    },
-    {
-      "id": 1478303425,
-      "full_name": "bentabet1967-ctrl/newfangled-saturate",
-      "html_url": "https://github.com/bentabet1967-ctrl/newfangled-saturate",
-      "description": "Shape, sculpt, and dial in harmonic color across channels with Newfangled Saturate",
-      "stars": 120,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-16T08:43:07Z",
-      "updated_at": "2026-12-05T00:21:29Z"
     }
   ]
 }
