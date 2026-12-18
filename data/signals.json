@@ -5,161 +5,139 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1555,
+  "total_found": 1554,
   "items": [
     {
       "id": 1136590548,
       "full_name": "affaan-m/ECC",
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 324508,
-      "forks": 47447,
+      "stars": 324644,
+      "forks": 47459,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18T10:20:12Z",
-      "updated_at": "2026-12-18T10:24:53Z"
+      "pushed_at": "2026-12-18T17:17:26Z",
+      "updated_at": "2026-12-18T17:19:55Z"
     },
     {
-      "id": 15315789,
-      "full_name": "Wox-launcher/Wox",
-      "html_url": "https://github.com/Wox-launcher/Wox",
-      "description": "A cross-platform launcher that simply works",
-      "stars": 27823,
-      "forks": 2458,
-      "language": "Go",
-      "pushed_at": "2026-12-18T10:19:13Z",
-      "updated_at": "2026-12-18T05:50:53Z"
-    },
-    {
-      "id": 353775942,
-      "full_name": "streetwriters/notesnook",
-      "html_url": "https://github.com/streetwriters/notesnook",
-      "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
-      "stars": 15081,
-      "forks": 1063,
+      "id": 78243781,
+      "full_name": "super-productivity/super-productivity",
+      "html_url": "https://github.com/super-productivity/super-productivity",
+      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+      "stars": 24747,
+      "forks": 2497,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T09:44:10Z",
-      "updated_at": "2026-12-18T09:59:06Z"
+      "pushed_at": "2026-12-18T16:36:53Z",
+      "updated_at": "2026-12-18T17:11:23Z"
     },
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 14472,
-      "forks": 860,
+      "stars": 14710,
+      "forks": 883,
       "language": "Rust",
-      "pushed_at": "2026-12-18T10:17:31Z",
-      "updated_at": "2026-12-18T10:26:38Z"
+      "pushed_at": "2026-12-18T16:47:44Z",
+      "updated_at": "2026-12-18T17:24:08Z"
     },
     {
-      "id": 1266135511,
-      "full_name": "Tianyu199509/DeskBox",
-      "html_url": "https://github.com/Tianyu199509/DeskBox",
-      "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
-      "stars": 11416,
-      "forks": 614,
-      "language": "C#",
-      "pushed_at": "2026-12-18T10:01:48Z",
-      "updated_at": "2026-12-18T10:27:08Z"
+      "id": 1284153858,
+      "full_name": "abue-ammar/tinycast",
+      "html_url": "https://github.com/abue-ammar/tinycast",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "stars": 10587,
+      "forks": 691,
+      "language": "Swift",
+      "pushed_at": "2026-12-18T16:31:26Z",
+      "updated_at": "2026-12-18T17:10:39Z"
     },
     {
-      "id": 1426181476,
-      "full_name": "oinkvm/oink",
-      "html_url": "https://github.com/oinkvm/oink",
-      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
-      "stars": 4558,
-      "forks": 402,
-      "language": "Rust",
-      "pushed_at": "2026-12-18T09:37:37Z",
-      "updated_at": "2026-12-18T09:56:41Z"
+      "id": 320469278,
+      "full_name": "jeffreytse/zsh-vi-mode",
+      "html_url": "https://github.com/jeffreytse/zsh-vi-mode",
+      "description": "💻 A better and friendly vi(vim) mode plugin for ZSH.",
+      "stars": 4504,
+      "forks": 160,
+      "language": "Shell",
+      "pushed_at": "2026-12-18T17:21:20Z",
+      "updated_at": "2026-12-18T13:29:47Z"
+    },
+    {
+      "id": 1010561139,
+      "full_name": "AmintaCCCP/GithubStarsManager",
+      "html_url": "https://github.com/AmintaCCCP/GithubStarsManager",
+      "description": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
+      "stars": 4066,
+      "forks": 214,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18T17:22:58Z",
+      "updated_at": "2026-12-18T11:26:54Z"
     },
     {
       "id": 1148683593,
       "full_name": "eval-exec/neomacs",
       "html_url": "https://github.com/eval-exec/neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1987,
+      "stars": 1990,
       "forks": 89,
       "language": "Rust",
-      "pushed_at": "2026-12-18T10:23:15Z",
-      "updated_at": "2026-12-18T10:09:49Z"
+      "pushed_at": "2026-12-18T17:05:04Z",
+      "updated_at": "2026-12-18T15:00:38Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1630,
-      "forks": 164,
+      "stars": 1643,
+      "forks": 165,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T10:25:45Z",
-      "updated_at": "2026-12-18T10:22:44Z"
-    },
-    {
-      "id": 1486826869,
-      "full_name": "Rover1218/PixelPerch",
-      "html_url": "https://github.com/Rover1218/PixelPerch",
-      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-      "stars": 1535,
-      "forks": 140,
-      "language": "Rust",
-      "pushed_at": "2026-12-18T09:53:59Z",
-      "updated_at": "2026-12-18T10:21:37Z"
-    },
-    {
-      "id": 1243160351,
-      "full_name": "liliu-z/stashbase",
-      "html_url": "https://github.com/liliu-z/stashbase",
-      "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
-      "stars": 1527,
-      "forks": 57,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-18T09:29:58Z",
-      "updated_at": "2026-12-18T10:02:50Z"
+      "pushed_at": "2026-12-18T16:53:57Z",
+      "updated_at": "2026-12-18T17:17:17Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1454,
-      "forks": 118,
+      "stars": 1475,
+      "forks": 121,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T10:25:57Z",
-      "updated_at": "2026-12-18T10:09:49Z"
+      "pushed_at": "2026-12-18T17:22:06Z",
+      "updated_at": "2026-12-18T17:23:07Z"
     },
     {
       "id": 1465885819,
       "full_name": "nimbra-mail/desktop",
       "html_url": "https://github.com/nimbra-mail/desktop",
       "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 1147,
-      "forks": 73,
+      "stars": 1160,
+      "forks": 74,
       "language": "Rust",
-      "pushed_at": "2026-12-18T10:08:51Z",
-      "updated_at": "2026-12-18T10:25:24Z"
+      "pushed_at": "2026-12-18T17:18:45Z",
+      "updated_at": "2026-12-18T17:21:24Z"
     },
     {
-      "id": 670118185,
-      "full_name": "zhugecaomao/ALTRun",
-      "html_url": "https://github.com/zhugecaomao/ALTRun",
-      "description": "A lightweight, open-source Alfred-style launcher for Windows.",
-      "stars": 507,
-      "forks": 22,
-      "language": "AutoHotkey",
-      "pushed_at": "2026-12-18T10:18:43Z",
-      "updated_at": "2026-12-18T08:50:41Z"
+      "id": 1234381241,
+      "full_name": "Priyanshu-byte-coder/devtrack",
+      "html_url": "https://github.com/Priyanshu-byte-coder/devtrack",
+      "description": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.",
+      "stars": 440,
+      "forks": 792,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18T17:18:22Z",
+      "updated_at": "2026-12-18T08:09:29Z"
     },
     {
-      "id": 737267757,
-      "full_name": "insin/control-panel-for-youtube",
-      "html_url": "https://github.com/insin/control-panel-for-youtube",
-      "description": "Browser extension which gives you more control over YouTube by adding missing options and UI improvements - for desktop & mobile browsers",
-      "stars": 466,
-      "forks": 23,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-18T09:29:11Z",
-      "updated_at": "2026-12-16T14:30:28Z"
+      "id": 1133241492,
+      "full_name": "gnoviawan/troupe",
+      "html_url": "https://github.com/gnoviawan/troupe",
+      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
+      "stars": 422,
+      "forks": 77,
+      "language": "Rust",
+      "pushed_at": "2026-12-18T17:24:44Z",
+      "updated_at": "2026-12-17T02:35:41Z"
     },
     {
       "id": 1288180765,
@@ -169,8 +147,30 @@
       "stars": 310,
       "forks": 8,
       "language": "Swift",
-      "pushed_at": "2026-12-18T10:25:56Z",
+      "pushed_at": "2026-12-18T17:16:30Z",
       "updated_at": "2026-12-15T05:25:03Z"
+    },
+    {
+      "id": 1436056460,
+      "full_name": "SumirSeth/wisp",
+      "html_url": "https://github.com/SumirSeth/wisp",
+      "description": "A fast, lean, opinionated dock and launcher for Windows. Replaces the taskbar, and Alt+Space grows the dock into a launcher. One 3 MB Rust program.",
+      "stars": 302,
+      "forks": 27,
+      "language": "Rust",
+      "pushed_at": "2026-12-18T16:49:09Z",
+      "updated_at": "2026-12-18T15:45:05Z"
+    },
+    {
+      "id": 676569489,
+      "full_name": "zeelsheladiya/Awesome-IDEs",
+      "html_url": "https://github.com/zeelsheladiya/Awesome-IDEs",
+      "description": "A curated list of Integrated Development Environments (IDEs) and related tools that can enhance your coding experience and boost your productivity. ",
+      "stars": 267,
+      "forks": 36,
+      "language": "Markdown",
+      "pushed_at": "2026-12-18T16:24:32Z",
+      "updated_at": "2026-12-18T12:29:22Z"
     }
   ]
 }
