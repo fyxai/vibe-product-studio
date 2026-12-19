@@ -5,40 +5,84 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1555,
+  "total_found": 1557,
   "items": [
+    {
+      "id": 1136590548,
+      "full_name": "affaan-m/ECC",
+      "html_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324841,
+      "forks": 47495,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-19T09:51:43Z",
+      "updated_at": "2026-12-19T09:52:21Z"
+    },
     {
       "id": 15315789,
       "full_name": "Wox-launcher/Wox",
       "html_url": "https://github.com/Wox-launcher/Wox",
       "description": "A cross-platform launcher that simply works",
-      "stars": 27820,
+      "stars": 27819,
       "forks": 2459,
       "language": "Go",
-      "pushed_at": "2026-12-19T03:04:26Z",
-      "updated_at": "2026-12-19T02:04:33Z"
+      "pushed_at": "2026-12-19T09:20:44Z",
+      "updated_at": "2026-12-19T09:33:37Z"
     },
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 14984,
-      "forks": 902,
+      "stars": 15182,
+      "forks": 913,
       "language": "Rust",
-      "pushed_at": "2026-12-19T03:52:56Z",
-      "updated_at": "2026-12-19T03:50:17Z"
+      "pushed_at": "2026-12-19T08:45:58Z",
+      "updated_at": "2026-12-19T09:53:32Z"
     },
     {
-      "id": 1284153858,
-      "full_name": "abue-ammar/tinycast",
-      "html_url": "https://github.com/abue-ammar/tinycast",
-      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
-      "stars": 10595,
-      "forks": 694,
+      "id": 375653778,
+      "full_name": "linearmouse/linearmouse",
+      "html_url": "https://github.com/linearmouse/linearmouse",
+      "description": "The mouse and trackpad utility for Mac.",
+      "stars": 7350,
+      "forks": 216,
       "language": "Swift",
-      "pushed_at": "2026-12-19T03:31:06Z",
-      "updated_at": "2026-12-19T03:43:31Z"
+      "pushed_at": "2026-12-19T09:37:20Z",
+      "updated_at": "2026-12-19T07:23:41Z"
+    },
+    {
+      "id": 1426181476,
+      "full_name": "oinkvm/oink",
+      "html_url": "https://github.com/oinkvm/oink",
+      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
+      "stars": 4596,
+      "forks": 407,
+      "language": "Rust",
+      "pushed_at": "2026-12-19T09:16:26Z",
+      "updated_at": "2026-12-19T09:44:44Z"
+    },
+    {
+      "id": 1079924730,
+      "full_name": "OmniNull/OmniWM",
+      "html_url": "https://github.com/OmniNull/OmniWM",
+      "description": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.",
+      "stars": 3967,
+      "forks": 212,
+      "language": "Swift",
+      "pushed_at": "2026-12-19T08:48:01Z",
+      "updated_at": "2026-12-19T09:36:23Z"
+    },
+    {
+      "id": 1443805845,
+      "full_name": "Renly1994/xiaotang-daozai",
+      "html_url": "https://github.com/Renly1994/xiaotang-daozai",
+      "description": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
+      "stars": 2702,
+      "forks": 402,
+      "language": "Rust",
+      "pushed_at": "2026-12-19T09:11:17Z",
+      "updated_at": "2026-12-19T09:35:06Z"
     },
     {
       "id": 1148683593,
@@ -48,129 +92,85 @@
       "stars": 1991,
       "forks": 89,
       "language": "Rust",
-      "pushed_at": "2026-12-19T03:52:53Z",
+      "pushed_at": "2026-12-19T09:52:06Z",
       "updated_at": "2026-12-18T19:40:54Z"
-    },
-    {
-      "id": 1412617976,
-      "full_name": "OpenTodoApp/OpenTodo",
-      "html_url": "https://github.com/OpenTodoApp/OpenTodo",
-      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1666,
-      "forks": 165,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19T02:44:34Z",
-      "updated_at": "2026-12-19T03:40:12Z"
-    },
-    {
-      "id": 1243160351,
-      "full_name": "liliu-z/stashbase",
-      "html_url": "https://github.com/liliu-z/stashbase",
-      "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
-      "stars": 1530,
-      "forks": 57,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19T03:04:55Z",
-      "updated_at": "2026-12-18T15:47:11Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1484,
-      "forks": 121,
+      "stars": 1505,
+      "forks": 123,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T03:46:42Z",
-      "updated_at": "2026-12-19T03:54:11Z"
+      "pushed_at": "2026-12-19T09:52:42Z",
+      "updated_at": "2026-12-19T09:44:35Z"
     },
     {
-      "id": 1465885819,
-      "full_name": "nimbra-mail/desktop",
-      "html_url": "https://github.com/nimbra-mail/desktop",
-      "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 1165,
-      "forks": 75,
-      "language": "Rust",
-      "pushed_at": "2026-12-19T03:55:27Z",
-      "updated_at": "2026-12-19T03:52:57Z"
+      "id": 1109341946,
+      "full_name": "asheshgoplani/agent-deck",
+      "html_url": "https://github.com/asheshgoplani/agent-deck",
+      "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
+      "stars": 1423,
+      "forks": 261,
+      "language": "Go",
+      "pushed_at": "2026-12-19T09:31:54Z",
+      "updated_at": "2026-12-19T08:32:31Z"
     },
     {
-      "id": 1311664525,
-      "full_name": "KitionAI/kition",
-      "html_url": "https://github.com/KitionAI/kition",
-      "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
-      "stars": 896,
-      "forks": 57,
-      "language": "Rust",
-      "pushed_at": "2026-12-19T03:51:12Z",
-      "updated_at": "2026-12-19T03:52:27Z"
+      "id": 821029450,
+      "full_name": "Dolov/chrome-QuickGo",
+      "html_url": "https://github.com/Dolov/chrome-QuickGo",
+      "description": "🚀 QuickGo 外链直达 — 无感知自动跳过知乎、简书、掘金、CSDN、少数派、Gitee 等 50+ 网站的安全中心跳转限制",
+      "stars": 780,
+      "forks": 29,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19T09:04:56Z",
+      "updated_at": "2026-12-17T19:29:19Z"
+    },
+    {
+      "id": 670118185,
+      "full_name": "zhugecaomao/ALTRun",
+      "html_url": "https://github.com/zhugecaomao/ALTRun",
+      "description": "A lightweight, open-source Alfred-style launcher for Windows.",
+      "stars": 509,
+      "forks": 22,
+      "language": "AutoHotkey",
+      "pushed_at": "2026-12-19T09:15:03Z",
+      "updated_at": "2026-12-19T02:41:17Z"
+    },
+    {
+      "id": 1234381241,
+      "full_name": "Priyanshu-byte-coder/devtrack",
+      "html_url": "https://github.com/Priyanshu-byte-coder/devtrack",
+      "description": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.",
+      "stars": 441,
+      "forks": 795,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19T09:06:08Z",
+      "updated_at": "2026-12-18T17:32:39Z"
     },
     {
       "id": 1133241492,
       "full_name": "gnoviawan/troupe",
       "html_url": "https://github.com/gnoviawan/troupe",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 423,
+      "stars": 424,
       "forks": 77,
       "language": "Rust",
-      "pushed_at": "2026-12-19T03:32:00Z",
-      "updated_at": "2026-12-19T00:57:43Z"
+      "pushed_at": "2026-12-19T09:49:37Z",
+      "updated_at": "2026-12-19T06:58:38Z"
     },
     {
-      "id": 1016255018,
-      "full_name": "theexperiencecompany/gaia",
-      "html_url": "https://github.com/theexperiencecompany/gaia",
-      "description": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, WhatsApp or Telegram. Bring your own model or run Ollama.",
-      "stars": 337,
-      "forks": 37,
-      "language": "Python",
-      "pushed_at": "2026-12-19T03:49:58Z",
-      "updated_at": "2026-12-18T18:37:07Z"
-    },
-    {
-      "id": 1288180765,
-      "full_name": "KiwiCanopy/KiwiDesk",
-      "html_url": "https://github.com/KiwiCanopy/KiwiDesk",
-      "description": "Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility only, never SIP.",
-      "stars": 310,
-      "forks": 8,
-      "language": "Swift",
-      "pushed_at": "2026-12-19T03:32:37Z",
-      "updated_at": "2026-12-15T05:25:03Z"
-    },
-    {
-      "id": 1161274003,
-      "full_name": "saurabhav88/EnviousWispr",
-      "html_url": "https://github.com/saurabhav88/EnviousWispr",
-      "description": "Free, open-source macOS dictation and bot-free meeting notes on Apple Silicon, with sub-second local transcription and no subscription.",
-      "stars": 260,
-      "forks": 21,
-      "language": "Swift",
-      "pushed_at": "2026-12-19T03:24:48Z",
-      "updated_at": "2026-12-18T20:25:36Z"
-    },
-    {
-      "id": 1435821582,
-      "full_name": "Yasine8710/orbit",
-      "html_url": "https://github.com/Yasine8710/orbit",
-      "description": "Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.",
-      "stars": 258,
-      "forks": 21,
-      "language": "Rust",
-      "pushed_at": "2026-12-19T02:49:46Z",
-      "updated_at": "2026-12-19T02:12:35Z"
-    },
-    {
-      "id": 1264434310,
-      "full_name": "Changan-Su/Forsion",
-      "html_url": "https://github.com/Changan-Su/Forsion",
-      "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
-      "stars": 238,
-      "forks": 0,
+      "id": 1444179327,
+      "full_name": "qybaihe/botark",
+      "html_url": "https://github.com/qybaihe/botark",
+      "description": "All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & Windows workspace.",
+      "stars": 353,
+      "forks": 42,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T03:55:22Z",
-      "updated_at": "2026-12-18T06:01:52Z"
+      "pushed_at": "2026-12-19T09:03:00Z",
+      "updated_at": "2026-12-19T09:51:50Z"
     }
   ]
 }
