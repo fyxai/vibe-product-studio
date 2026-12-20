@@ -5,117 +5,128 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1561,
+  "total_found": 1560,
   "items": [
     {
-      "id": 1136590548,
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 325364,
-      "forks": 47576,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-20T09:42:24Z",
-      "updated_at": "2026-12-20T09:49:28Z"
+      "id": 164140756,
+      "full_name": "files-community/Files",
+      "html_url": "https://github.com/files-community/Files",
+      "description": "A modern file manager that helps users organize their files and folders.",
+      "stars": 47414,
+      "forks": 3097,
+      "language": "C#",
+      "pushed_at": "2026-12-20T16:18:57Z",
+      "updated_at": "2026-12-20T16:46:45Z"
     },
     {
-      "id": 15315789,
-      "full_name": "Wox-launcher/Wox",
-      "html_url": "https://github.com/Wox-launcher/Wox",
-      "description": "A cross-platform launcher that simply works",
-      "stars": 27826,
-      "forks": 2458,
-      "language": "Go",
-      "pushed_at": "2026-12-20T09:03:37Z",
-      "updated_at": "2026-12-20T09:35:43Z"
-    },
-    {
-      "id": 916009087,
-      "full_name": "rowboatlabs/rowboat",
-      "html_url": "https://github.com/rowboatlabs/rowboat",
-      "description": "Your agent team, in one group chat.",
-      "stars": 18390,
-      "forks": 1850,
+      "id": 78243781,
+      "full_name": "super-productivity/super-productivity",
+      "html_url": "https://github.com/super-productivity/super-productivity",
+      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+      "stars": 24809,
+      "forks": 2512,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T08:58:59Z",
-      "updated_at": "2026-12-20T09:24:17Z"
+      "pushed_at": "2026-12-20T16:46:28Z",
+      "updated_at": "2026-12-20T16:34:41Z"
     },
     {
-      "id": 1426181476,
-      "full_name": "oinkvm/oink",
-      "html_url": "https://github.com/oinkvm/oink",
-      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
-      "stars": 4630,
-      "forks": 411,
+      "id": 1449695486,
+      "full_name": "gelenmedya/rustyfiles",
+      "html_url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 16495,
+      "forks": 977,
       "language": "Rust",
-      "pushed_at": "2026-12-20T09:24:21Z",
-      "updated_at": "2026-12-20T09:31:17Z"
+      "pushed_at": "2026-12-20T16:42:17Z",
+      "updated_at": "2026-12-20T16:50:30Z"
     },
     {
-      "id": 1488346047,
-      "full_name": "erkamyaman/sleepytoken",
-      "html_url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 2296,
-      "forks": 217,
-      "language": "Rust",
-      "pushed_at": "2026-12-20T09:24:14Z",
-      "updated_at": "2026-12-20T09:54:05Z"
-    },
-    {
-      "id": 632693436,
-      "full_name": "FriesI23/mhabit",
-      "html_url": "https://github.com/FriesI23/mhabit",
-      "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
-      "stars": 1766,
-      "forks": 104,
-      "language": "Dart",
-      "pushed_at": "2026-12-20T09:52:09Z",
-      "updated_at": "2026-12-19T17:09:09Z"
-    },
-    {
-      "id": 1412617976,
-      "full_name": "OpenTodoApp/OpenTodo",
-      "html_url": "https://github.com/OpenTodoApp/OpenTodo",
-      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1760,
-      "forks": 173,
+      "id": 1110782890,
+      "full_name": "YishenTu/claudian",
+      "html_url": "https://github.com/YishenTu/claudian",
+      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+      "stars": 16338,
+      "forks": 1145,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T09:51:15Z",
-      "updated_at": "2026-12-20T09:54:58Z"
+      "pushed_at": "2026-12-20T16:44:41Z",
+      "updated_at": "2026-12-20T15:39:35Z"
+    },
+    {
+      "id": 939207877,
+      "full_name": "mg-chao/snow-shot",
+      "html_url": "https://github.com/mg-chao/snow-shot",
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "stars": 9046,
+      "forks": 616,
+      "language": "C++",
+      "pushed_at": "2026-12-20T16:21:52Z",
+      "updated_at": "2026-12-20T16:36:33Z"
+    },
+    {
+      "id": 11512043,
+      "full_name": "tasks/tasks",
+      "html_url": "https://github.com/tasks/tasks",
+      "description": "Bringing Astrid Tasks back from the dead",
+      "stars": 5894,
+      "forks": 694,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-20T16:31:35Z",
+      "updated_at": "2026-12-20T16:36:47Z"
+    },
+    {
+      "id": 320469278,
+      "full_name": "jeffreytse/zsh-vi-mode",
+      "html_url": "https://github.com/jeffreytse/zsh-vi-mode",
+      "description": "💻 A better and friendly vi(vim) mode plugin for ZSH.",
+      "stars": 4505,
+      "forks": 161,
+      "language": "Shell",
+      "pushed_at": "2026-12-20T16:48:57Z",
+      "updated_at": "2026-12-20T05:22:46Z"
+    },
+    {
+      "id": 1010561139,
+      "full_name": "AmintaCCCP/GithubStarsManager",
+      "html_url": "https://github.com/AmintaCCCP/GithubStarsManager",
+      "description": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
+      "stars": 4075,
+      "forks": 215,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-20T16:45:25Z",
+      "updated_at": "2026-12-20T14:14:24Z"
+    },
+    {
+      "id": 940594927,
+      "full_name": "open-saas-directory/awesome-native-macosx-apps",
+      "html_url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+      "description": "Discover the best mac apps",
+      "stars": 2871,
+      "forks": 353,
+      "language": "Shell",
+      "pushed_at": "2026-12-20T16:32:00Z",
+      "updated_at": "2026-12-20T16:39:06Z"
+    },
+    {
+      "id": 1111053300,
+      "full_name": "yuzeguitarist/Deck",
+      "html_url": "https://github.com/yuzeguitarist/Deck",
+      "description": "Deck is a modern, native, privacy-first clipboard manager for macOS.",
+      "stars": 1561,
+      "forks": 56,
+      "language": "Swift",
+      "pushed_at": "2026-12-20T16:07:59Z",
+      "updated_at": "2026-12-18T10:45:32Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1545,
-      "forks": 126,
+      "stars": 1558,
+      "forks": 127,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T09:51:44Z",
-      "updated_at": "2026-12-20T09:51:20Z"
-    },
-    {
-      "id": 1109341946,
-      "full_name": "asheshgoplani/agent-deck",
-      "html_url": "https://github.com/asheshgoplani/agent-deck",
-      "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
-      "stars": 1427,
-      "forks": 263,
-      "language": "Go",
-      "pushed_at": "2026-12-20T09:45:48Z",
-      "updated_at": "2026-12-20T00:14:51Z"
-    },
-    {
-      "id": 1465885819,
-      "full_name": "nimbra-mail/desktop",
-      "html_url": "https://github.com/nimbra-mail/desktop",
-      "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 1222,
-      "forks": 82,
-      "language": "Rust",
-      "pushed_at": "2026-12-20T09:55:09Z",
-      "updated_at": "2026-12-20T09:48:36Z"
+      "pushed_at": "2026-12-20T16:51:19Z",
+      "updated_at": "2026-12-20T16:49:58Z"
     },
     {
       "id": 1332399543,
@@ -125,8 +136,19 @@
       "stars": 594,
       "forks": 82,
       "language": "Swift",
-      "pushed_at": "2026-12-20T09:54:02Z",
+      "pushed_at": "2026-12-20T16:50:13Z",
       "updated_at": "2026-12-20T07:45:16Z"
+    },
+    {
+      "id": 462913472,
+      "full_name": "r3bl-org/r3bl-open-core",
+      "html_url": "https://github.com/r3bl-org/r3bl-open-core",
+      "description": "Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY multiplexing & rust-analyzer MCP server.",
+      "stars": 490,
+      "forks": 33,
+      "language": "Rust",
+      "pushed_at": "2026-12-20T16:39:37Z",
+      "updated_at": "2026-12-10T06:55:48Z"
     },
     {
       "id": 1133241492,
@@ -136,19 +158,8 @@
       "stars": 425,
       "forks": 77,
       "language": "Rust",
-      "pushed_at": "2026-12-20T09:40:29Z",
+      "pushed_at": "2026-12-20T16:48:32Z",
       "updated_at": "2026-12-20T05:50:49Z"
-    },
-    {
-      "id": 1444179327,
-      "full_name": "qybaihe/botark",
-      "html_url": "https://github.com/qybaihe/botark",
-      "description": "All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & Windows workspace.",
-      "stars": 389,
-      "forks": 49,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T09:44:11Z",
-      "updated_at": "2026-12-20T08:41:27Z"
     },
     {
       "id": 1436056460,
@@ -158,19 +169,8 @@
       "stars": 308,
       "forks": 29,
       "language": "Rust",
-      "pushed_at": "2026-12-20T09:49:41Z",
+      "pushed_at": "2026-12-20T16:39:14Z",
       "updated_at": "2026-12-20T09:50:57Z"
-    },
-    {
-      "id": 1240693829,
-      "full_name": "GXSZone/ClipboardX",
-      "html_url": "https://github.com/GXSZone/ClipboardX",
-      "description": "Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPUI — floating mini-capsule, smart hover preview, native OCR & zero telemetry.",
-      "stars": 306,
-      "forks": 31,
-      "language": "Rust",
-      "pushed_at": "2026-12-20T09:44:23Z",
-      "updated_at": "2026-12-20T08:50:03Z"
     }
   ]
 }
