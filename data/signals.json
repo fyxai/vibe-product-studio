@@ -5,95 +5,150 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1560,
+  "total_found": 1561,
   "items": [
+    {
+      "id": 396569538,
+      "full_name": "khoj-ai/khoj",
+      "html_url": "https://github.com/khoj-ai/khoj",
+      "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+      "stars": 38497,
+      "forks": 2610,
+      "language": "Python",
+      "pushed_at": "2026-12-20T02:22:44Z",
+      "updated_at": "2026-12-20T03:17:23Z"
+    },
+    {
+      "id": 15315789,
+      "full_name": "Wox-launcher/Wox",
+      "html_url": "https://github.com/Wox-launcher/Wox",
+      "description": "A cross-platform launcher that simply works",
+      "stars": 27822,
+      "forks": 2458,
+      "language": "Go",
+      "pushed_at": "2026-12-20T03:04:56Z",
+      "updated_at": "2026-12-20T00:24:11Z"
+    },
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 15742,
-      "forks": 937,
+      "stars": 15889,
+      "forks": 945,
       "language": "Rust",
-      "pushed_at": "2026-12-19T21:38:56Z",
-      "updated_at": "2026-12-19T22:45:37Z"
+      "pushed_at": "2026-12-20T03:23:44Z",
+      "updated_at": "2026-12-20T03:44:02Z"
     },
     {
-      "id": 1329272295,
-      "full_name": "Leonxlnx/unlazy",
-      "html_url": "https://github.com/Leonxlnx/unlazy",
-      "description": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
-      "stars": 4713,
-      "forks": 375,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-19T21:44:27Z",
-      "updated_at": "2026-12-19T22:21:58Z"
+      "id": 189829392,
+      "full_name": "ever-co/gauzy",
+      "html_url": "https://github.com/ever-co/gauzy",
+      "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
+      "stars": 8966,
+      "forks": 1382,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-20T03:38:42Z",
+      "updated_at": "2026-12-20T03:36:11Z"
     },
     {
-      "id": 187916430,
-      "full_name": "muety/wakapi",
-      "html_url": "https://github.com/muety/wakapi",
-      "description": "📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics",
-      "stars": 4490,
-      "forks": 316,
-      "language": "Go",
-      "pushed_at": "2026-12-19T21:44:48Z",
-      "updated_at": "2026-12-18T04:31:46Z"
+      "id": 418086942,
+      "full_name": "plainhub/plain-app",
+      "html_url": "https://github.com/plainhub/plain-app",
+      "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+      "stars": 7420,
+      "forks": 466,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-20T03:33:59Z",
+      "updated_at": "2026-12-19T22:54:15Z"
     },
     {
-      "id": 1079924730,
-      "full_name": "OmniNull/OmniWM",
-      "html_url": "https://github.com/OmniNull/OmniWM",
-      "description": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.",
-      "stars": 3972,
-      "forks": 213,
-      "language": "Swift",
-      "pushed_at": "2026-12-19T21:52:00Z",
-      "updated_at": "2026-12-19T21:29:27Z"
+      "id": 19825320,
+      "full_name": "git-town/git-town",
+      "html_url": "https://github.com/git-town/git-town",
+      "description": "Git branches made easy",
+      "stars": 3418,
+      "forks": 179,
+      "language": "Gherkin",
+      "pushed_at": "2026-12-20T02:27:55Z",
+      "updated_at": "2026-12-20T00:42:56Z"
     },
     {
-      "id": 1274193533,
-      "full_name": "yuan278501381/Tools3000",
-      "html_url": "https://github.com/yuan278501381/Tools3000",
-      "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
-      "stars": 1850,
-      "forks": 140,
-      "language": "C++",
-      "pushed_at": "2026-12-19T21:45:02Z",
-      "updated_at": "2026-12-19T18:01:35Z"
+      "id": 1111978380,
+      "full_name": "dongdongbh/Mindwtr",
+      "html_url": "https://github.com/dongdongbh/Mindwtr",
+      "description": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
+      "stars": 2627,
+      "forks": 185,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-20T03:23:38Z",
+      "updated_at": "2026-12-20T03:42:55Z"
+    },
+    {
+      "id": 1488346047,
+      "full_name": "erkamyaman/sleepytoken",
+      "html_url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 2279,
+      "forks": 216,
+      "language": "Rust",
+      "pushed_at": "2026-12-20T02:59:07Z",
+      "updated_at": "2026-12-20T03:17:50Z"
+    },
+    {
+      "id": 1148683593,
+      "full_name": "eval-exec/neomacs",
+      "html_url": "https://github.com/eval-exec/neomacs",
+      "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
+      "stars": 1994,
+      "forks": 90,
+      "language": "Rust",
+      "pushed_at": "2026-12-20T03:39:57Z",
+      "updated_at": "2026-12-19T23:50:57Z"
+    },
+    {
+      "id": 860188605,
+      "full_name": "iwe-org/iwe",
+      "html_url": "https://github.com/iwe-org/iwe",
+      "description": "Markdown knowledge graph — persistent memory for your AI agents",
+      "stars": 1898,
+      "forks": 99,
+      "language": "Rust",
+      "pushed_at": "2026-12-20T02:27:27Z",
+      "updated_at": "2026-12-20T00:08:27Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1730,
-      "forks": 170,
+      "stars": 1740,
+      "forks": 172,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T22:37:20Z",
-      "updated_at": "2026-12-19T22:33:59Z"
+      "pushed_at": "2026-12-20T02:49:12Z",
+      "updated_at": "2026-12-20T03:32:53Z"
     },
     {
       "id": 1465885819,
       "full_name": "nimbra-mail/desktop",
       "html_url": "https://github.com/nimbra-mail/desktop",
       "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 1197,
+      "stars": 1207,
       "forks": 82,
       "language": "Rust",
-      "pushed_at": "2026-12-19T22:38:22Z",
-      "updated_at": "2026-12-19T22:34:23Z"
+      "pushed_at": "2026-12-20T03:44:34Z",
+      "updated_at": "2026-12-20T03:29:37Z"
     },
     {
-      "id": 1133241492,
-      "full_name": "gnoviawan/troupe",
-      "html_url": "https://github.com/gnoviawan/troupe",
-      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 424,
-      "forks": 77,
-      "language": "Rust",
-      "pushed_at": "2026-12-19T22:34:57Z",
-      "updated_at": "2026-12-19T06:58:38Z"
+      "id": 1281898617,
+      "full_name": "qpst4/XGesture",
+      "html_url": "https://github.com/qpst4/XGesture",
+      "description": "The ultimate open-source Android gesture & one-hand navigation suite. An all-in-one OHO+ (One Hand Operation+), FooView & Quick Cursor alternative with offline OCR and Shizuku.",
+      "stars": 455,
+      "forks": 36,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-20T02:53:43Z",
+      "updated_at": "2026-12-20T00:07:06Z"
     },
     {
       "id": 1016255018,
@@ -103,41 +158,8 @@
       "stars": 337,
       "forks": 37,
       "language": "Python",
-      "pushed_at": "2026-12-19T22:39:59Z",
+      "pushed_at": "2026-12-20T03:36:08Z",
       "updated_at": "2026-12-19T12:31:22Z"
-    },
-    {
-      "id": 1339903141,
-      "full_name": "smarzban/tsk",
-      "html_url": "https://github.com/smarzban/tsk",
-      "description": "tsk, a Linear/Notion alternative that stays in the terminal: a shared task board for you and your agents. TUI for you, CLI for them.",
-      "stars": 326,
-      "forks": 21,
-      "language": "Rust",
-      "pushed_at": "2026-12-19T22:45:32Z",
-      "updated_at": "2026-12-19T11:18:27Z"
-    },
-    {
-      "id": 1161274003,
-      "full_name": "saurabhav88/EnviousWispr",
-      "html_url": "https://github.com/saurabhav88/EnviousWispr",
-      "description": "Free, open-source macOS dictation and bot-free meeting notes on Apple Silicon, with sub-second local transcription and no subscription.",
-      "stars": 261,
-      "forks": 21,
-      "language": "Swift",
-      "pushed_at": "2026-12-19T21:32:56Z",
-      "updated_at": "2026-12-19T17:58:10Z"
-    },
-    {
-      "id": 1233295735,
-      "full_name": "AlysisAi/AlysisCode",
-      "html_url": "https://github.com/AlysisAi/AlysisCode",
-      "description": "Alysis AI — one desktop app for building software with Alysis Code, creating documents with Alysis Work, and delegating ongoing tasks to Alysis Owls.",
-      "stars": 246,
-      "forks": 30,
-      "language": "Python",
-      "pushed_at": "2026-12-19T22:28:39Z",
-      "updated_at": "2026-12-19T06:14:22Z"
     },
     {
       "id": 1264434310,
@@ -147,30 +169,8 @@
       "stars": 239,
       "forks": 1,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T22:41:11Z",
+      "pushed_at": "2026-12-20T03:43:09Z",
       "updated_at": "2026-12-19T08:11:10Z"
-    },
-    {
-      "id": 1133644268,
-      "full_name": "LayerNorm/overlay",
-      "html_url": "https://github.com/LayerNorm/overlay",
-      "description": "The AI Chief of Staff that works with your team",
-      "stars": 206,
-      "forks": 30,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19T22:35:18Z",
-      "updated_at": "2026-12-19T07:05:01Z"
-    },
-    {
-      "id": 1466747904,
-      "full_name": "chongyangzhang92-hub/codex-go",
-      "html_url": "https://github.com/chongyangzhang92-hub/codex-go",
-      "description": "Bring Codex CLI to Android — with a built-in on-device Skydive-class virtual-screen engine (no PC, no cloud VM). | 把 Codex 搬进手机，内置能平替 Skydive 的手机虚拟屏引擎。",
-      "stars": 138,
-      "forks": 6,
-      "language": "Kotlin",
-      "pushed_at": "2026-12-19T21:28:58Z",
-      "updated_at": "2026-12-19T18:41:40Z"
     }
   ]
 }
