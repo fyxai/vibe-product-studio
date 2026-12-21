@@ -8,81 +8,125 @@
   "total_found": 1560,
   "items": [
     {
-      "id": 164140756,
-      "full_name": "files-community/Files",
-      "html_url": "https://github.com/files-community/Files",
-      "description": "A modern file manager that helps users organize their files and folders.",
-      "stars": 47425,
-      "forks": 3097,
-      "language": "C#",
-      "pushed_at": "2026-12-20T22:38:17Z",
-      "updated_at": "2026-12-20T22:54:32Z"
-    },
-    {
-      "id": 916009087,
-      "full_name": "rowboatlabs/rowboat",
-      "html_url": "https://github.com/rowboatlabs/rowboat",
-      "description": "Your agent team, in one group chat.",
-      "stars": 18393,
-      "forks": 1849,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T22:22:46Z",
-      "updated_at": "2026-12-20T22:54:16Z"
-    },
-    {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 16751,
-      "forks": 991,
+      "stars": 16969,
+      "forks": 1002,
       "language": "Rust",
-      "pushed_at": "2026-12-20T22:53:04Z",
-      "updated_at": "2026-12-20T23:02:52Z"
+      "pushed_at": "2026-12-21T03:22:57Z",
+      "updated_at": "2026-12-21T04:00:00Z"
     },
     {
-      "id": 939207877,
-      "full_name": "mg-chao/snow-shot",
-      "html_url": "https://github.com/mg-chao/snow-shot",
-      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
-      "stars": 9051,
-      "forks": 615,
+      "id": 736435794,
+      "full_name": "joshmedeski/sesh",
+      "html_url": "https://github.com/joshmedeski/sesh",
+      "description": "Smart multiplexer session manager",
+      "stars": 2965,
+      "forks": 145,
+      "language": "Go",
+      "pushed_at": "2026-12-21T03:55:29Z",
+      "updated_at": "2026-12-21T03:37:44Z"
+    },
+    {
+      "id": 1443805845,
+      "full_name": "Renly1994/xiaotang-daozai",
+      "html_url": "https://github.com/Renly1994/xiaotang-daozai",
+      "description": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
+      "stars": 2744,
+      "forks": 406,
+      "language": "Rust",
+      "pushed_at": "2026-12-21T03:35:12Z",
+      "updated_at": "2026-12-21T03:46:50Z"
+    },
+    {
+      "id": 1409660690,
+      "full_name": "LingCore/WinShun",
+      "html_url": "https://github.com/LingCore/WinShun",
+      "description": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
+      "stars": 2283,
+      "forks": 146,
       "language": "C++",
-      "pushed_at": "2026-12-20T22:06:32Z",
-      "updated_at": "2026-12-20T22:50:13Z"
-    },
-    {
-      "id": 993148803,
-      "full_name": "Dpro-at/Girru",
-      "html_url": "https://github.com/Dpro-at/Girru",
-      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
-      "stars": 2785,
-      "forks": 128,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T22:33:24Z",
-      "updated_at": "2026-12-20T17:35:49Z"
-    },
-    {
-      "id": 1412617976,
-      "full_name": "OpenTodoApp/OpenTodo",
-      "html_url": "https://github.com/OpenTodoApp/OpenTodo",
-      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 1798,
-      "forks": 175,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T22:09:17Z",
-      "updated_at": "2026-12-20T23:01:12Z"
+      "pushed_at": "2026-12-21T03:51:45Z",
+      "updated_at": "2026-12-21T02:43:02Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1560,
-      "forks": 127,
+      "stars": 1575,
+      "forks": 128,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T23:03:18Z",
-      "updated_at": "2026-12-20T19:14:15Z"
+      "pushed_at": "2026-12-21T03:58:25Z",
+      "updated_at": "2026-12-21T03:54:42Z"
+    },
+    {
+      "id": 1243160351,
+      "full_name": "liliu-z/stashbase",
+      "html_url": "https://github.com/liliu-z/stashbase",
+      "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
+      "stars": 1539,
+      "forks": 57,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-21T03:47:33Z",
+      "updated_at": "2026-12-21T04:01:43Z"
+    },
+    {
+      "id": 195219873,
+      "full_name": "leafOfTree/WindowTabs",
+      "html_url": "https://github.com/leafOfTree/WindowTabs",
+      "description": "Browser-style tabs for your desktop windows.",
+      "stars": 1071,
+      "forks": 94,
+      "language": "F#",
+      "pushed_at": "2026-12-21T03:24:13Z",
+      "updated_at": "2026-12-20T08:05:41Z"
+    },
+    {
+      "id": 1149110392,
+      "full_name": "kesslernity/awesome-microsoft-copilot-prompts",
+      "html_url": "https://github.com/kesslernity/awesome-microsoft-copilot-prompts",
+      "description": "The definitive Microsoft 365 Copilot prompt library for business teams. 601 prompts for Office apps, Copilot Studio, security operations, and enterprise deployment.",
+      "stars": 614,
+      "forks": 83,
+      "language": "Unknown",
+      "pushed_at": "2026-12-21T03:30:51Z",
+      "updated_at": "2026-12-20T00:56:43Z"
+    },
+    {
+      "id": 1443910681,
+      "full_name": "TixXin/Fuyu",
+      "html_url": "https://github.com/TixXin/Fuyu",
+      "description": "Fuyu (浮屿) — a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
+      "stars": 601,
+      "forks": 12,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-21T04:02:32Z",
+      "updated_at": "2026-12-21T02:22:38Z"
+    },
+    {
+      "id": 1332399543,
+      "full_name": "JiangNanGenius/floe-agent",
+      "html_url": "https://github.com/JiangNanGenius/floe-agent",
+      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+      "stars": 594,
+      "forks": 82,
+      "language": "Swift",
+      "pushed_at": "2026-12-21T03:39:09Z",
+      "updated_at": "2026-12-20T07:45:16Z"
+    },
+    {
+      "id": 1133241492,
+      "full_name": "gnoviawan/troupe",
+      "html_url": "https://github.com/gnoviawan/troupe",
+      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
+      "stars": 427,
+      "forks": 77,
+      "language": "Rust",
+      "pushed_at": "2026-12-21T03:39:00Z",
+      "updated_at": "2026-12-21T03:34:55Z"
     },
     {
       "id": 1016255018,
@@ -92,85 +136,41 @@
       "stars": 337,
       "forks": 37,
       "language": "Python",
-      "pushed_at": "2026-12-20T23:03:32Z",
+      "pushed_at": "2026-12-21T04:00:28Z",
       "updated_at": "2026-12-19T12:31:22Z"
+    },
+    {
+      "id": 1404400799,
+      "full_name": "keros68/binglan",
+      "html_url": "https://github.com/keros68/binglan",
+      "description": "冰蓝桌面：Windows 11 桌面伴侣，统一桌面信息卡片、待办便签、安全分组盒、Dock 与任务栏外观",
+      "stars": 326,
+      "forks": 32,
+      "language": "C#",
+      "pushed_at": "2026-12-21T03:26:34Z",
+      "updated_at": "2026-12-21T01:54:18Z"
     },
     {
       "id": 1288180765,
       "full_name": "KiwiCanopy/KiwiDesk",
       "html_url": "https://github.com/KiwiCanopy/KiwiDesk",
       "description": "Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility only, never SIP.",
-      "stars": 317,
+      "stars": 320,
       "forks": 8,
       "language": "Swift",
-      "pushed_at": "2026-12-20T23:02:47Z",
-      "updated_at": "2026-12-20T17:01:07Z"
+      "pushed_at": "2026-12-21T03:50:02Z",
+      "updated_at": "2026-12-21T03:19:26Z"
     },
     {
-      "id": 1264434310,
-      "full_name": "Changan-Su/Forsion",
-      "html_url": "https://github.com/Changan-Su/Forsion",
-      "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
-      "stars": 240,
-      "forks": 2,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T22:51:49Z",
-      "updated_at": "2026-12-20T16:32:08Z"
-    },
-    {
-      "id": 1474586754,
-      "full_name": "Hemanthanguru/microsoft-office-pro-madamir",
-      "html_url": "https://github.com/Hemanthanguru/microsoft-office-pro-madamir",
-      "description": "Build and manage documents with Microsoft Office Pro Madamir productivity tools.",
-      "stars": 169,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-20T22:02:23Z",
-      "updated_at": "2026-12-18T11:09:03Z"
-    },
-    {
-      "id": 1165269890,
-      "full_name": "EvanZhang008/open-walnut",
-      "html_url": "https://github.com/EvanZhang008/open-walnut",
-      "description": "Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.",
-      "stars": 132,
-      "forks": 13,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20T22:56:34Z",
-      "updated_at": "2026-12-19T02:18:02Z"
-    },
-    {
-      "id": 1478292676,
-      "full_name": "eren-mrdnoglu/dxo-pureraw",
-      "html_url": "https://github.com/eren-mrdnoglu/dxo-pureraw",
-      "description": "DxO PureRAW: Neural RAW Denoising, Lens Corrections and Batch Conversion Workflow",
-      "stars": 120,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-20T22:00:34Z",
-      "updated_at": "2026-12-05T00:17:32Z"
-    },
-    {
-      "id": 1478314682,
-      "full_name": "renprzty/transmit-5-file-transfer",
-      "html_url": "https://github.com/renprzty/transmit-5-file-transfer",
-      "description": "Dual-pane SFTP and S3 file transfer client for Windows with sync browsing and batch queues",
-      "stars": 120,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-20T22:03:15Z",
-      "updated_at": "2026-12-05T00:11:10Z"
-    },
-    {
-      "id": 1478315616,
-      "full_name": "aitzzmati-dot/u-he-tyrell-n6-synthesizer",
-      "html_url": "https://github.com/aitzzmati-dot/u-he-tyrell-n6-synthesizer",
-      "description": "U-he Tyrell N6 Synthesizer: Dual-Oscillator Virtual Instrument for Windows 10/11",
-      "stars": 119,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-20T21:59:43Z",
-      "updated_at": "2026-12-05T00:10:18Z"
+      "id": 1120438074,
+      "full_name": "kaima2022/Health-reminder",
+      "html_url": "https://github.com/kaima2022/Health-reminder",
+      "description": "This is a high-performance desktop application developed using Rust and Tauri, designed to help you stay focused on your work while scientifically managing sedentary time, hydration, and eye rest through intelligent task scheduling and multi-dimensional reminders.一款基于 Rust 与 Tauri 开发的高性能桌面应用，旨在通过智能化的任务排程与多维提醒，帮助你在专注工作的同时，科学地进行久坐、补水与用眼休息。",
+      "stars": 306,
+      "forks": 28,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-21T03:56:31Z",
+      "updated_at": "2026-12-17T01:41:54Z"
     }
   ]
 }
