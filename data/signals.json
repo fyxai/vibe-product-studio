@@ -5,84 +5,95 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1574,
+  "total_found": 1575,
   "items": [
     {
       "id": 78243781,
       "full_name": "super-productivity/super-productivity",
       "html_url": "https://github.com/super-productivity/super-productivity",
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
-      "stars": 24886,
-      "forks": 2502,
+      "stars": 24890,
+      "forks": 2504,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T23:35:59Z",
-      "updated_at": "2026-12-23T21:39:12Z"
+      "pushed_at": "2026-12-24T04:58:25Z",
+      "updated_at": "2026-12-24T04:45:27Z"
     },
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 19962,
-      "forks": 1189,
+      "stars": 20183,
+      "forks": 1205,
       "language": "Rust",
-      "pushed_at": "2026-12-23T23:17:32Z",
-      "updated_at": "2026-12-23T23:52:35Z"
+      "pushed_at": "2026-12-24T05:20:31Z",
+      "updated_at": "2026-12-24T05:20:09Z"
     },
     {
-      "id": 993148803,
-      "full_name": "Dpro-at/Girru",
-      "html_url": "https://github.com/Dpro-at/Girru",
-      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
-      "stars": 3050,
-      "forks": 140,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-23T22:46:08Z",
-      "updated_at": "2026-12-23T17:49:06Z"
+      "id": 1079924730,
+      "full_name": "OmniNull/OmniWM",
+      "html_url": "https://github.com/OmniNull/OmniWM",
+      "description": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.",
+      "stars": 4043,
+      "forks": 219,
+      "language": "Swift",
+      "pushed_at": "2026-12-24T05:09:11Z",
+      "updated_at": "2026-12-24T04:41:04Z"
     },
     {
-      "id": 16063480,
-      "full_name": "extesy/hoverzoom",
-      "html_url": "https://github.com/extesy/hoverzoom",
-      "description": "Google Chrome extension for zooming images on mouse hover",
-      "stars": 2104,
-      "forks": 234,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-23T23:48:39Z",
-      "updated_at": "2026-12-21T23:46:20Z"
+      "id": 1274193533,
+      "full_name": "yuan278501381/Tools3000",
+      "html_url": "https://github.com/yuan278501381/Tools3000",
+      "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
+      "stars": 2121,
+      "forks": 152,
+      "language": "C++",
+      "pushed_at": "2026-12-24T05:18:50Z",
+      "updated_at": "2026-12-24T05:10:11Z"
+    },
+    {
+      "id": 1148683593,
+      "full_name": "eval-exec/neomacs",
+      "html_url": "https://github.com/eval-exec/neomacs",
+      "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
+      "stars": 2005,
+      "forks": 92,
+      "language": "Rust",
+      "pushed_at": "2026-12-24T04:51:50Z",
+      "updated_at": "2026-12-24T05:09:41Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1910,
-      "forks": 155,
+      "stars": 1972,
+      "forks": 157,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T23:55:05Z",
-      "updated_at": "2026-12-23T19:26:24Z"
+      "pushed_at": "2026-12-24T05:22:24Z",
+      "updated_at": "2026-12-24T05:19:42Z"
     },
     {
       "id": 1465885819,
       "full_name": "nimbra-mail/desktop",
       "html_url": "https://github.com/nimbra-mail/desktop",
       "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
-      "stars": 1447,
-      "forks": 94,
+      "stars": 1454,
+      "forks": 95,
       "language": "Rust",
-      "pushed_at": "2026-12-23T23:37:39Z",
-      "updated_at": "2026-12-23T23:35:13Z"
+      "pushed_at": "2026-12-24T05:22:26Z",
+      "updated_at": "2026-12-24T04:36:00Z"
     },
     {
-      "id": 1443910681,
-      "full_name": "TixXin/Fuyu",
-      "html_url": "https://github.com/TixXin/Fuyu",
-      "description": "Fuyu (浮屿) — a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
-      "stars": 614,
-      "forks": 13,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-23T23:06:32Z",
-      "updated_at": "2026-12-23T12:46:35Z"
+      "id": 1311664525,
+      "full_name": "KitionAI/kition",
+      "html_url": "https://github.com/KitionAI/kition",
+      "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+      "stars": 934,
+      "forks": 62,
+      "language": "Rust",
+      "pushed_at": "2026-12-24T05:13:54Z",
+      "updated_at": "2026-12-23T22:14:35Z"
     },
     {
       "id": 1142482827,
@@ -92,8 +103,19 @@
       "stars": 530,
       "forks": 137,
       "language": "Python",
-      "pushed_at": "2026-12-23T23:16:13Z",
+      "pushed_at": "2026-12-24T05:16:58Z",
       "updated_at": "2026-12-19T07:43:38Z"
+    },
+    {
+      "id": 1281898617,
+      "full_name": "qpst4/XGesture",
+      "html_url": "https://github.com/qpst4/XGesture",
+      "description": "The ultimate open-source Android gesture & one-hand navigation suite. An all-in-one OHO+ (One Hand Operation+), FooView & Quick Cursor alternative with offline OCR and Shizuku.",
+      "stars": 467,
+      "forks": 39,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-24T04:14:28Z",
+      "updated_at": "2026-12-23T04:14:14Z"
     },
     {
       "id": 1133241492,
@@ -103,19 +125,8 @@
       "stars": 433,
       "forks": 81,
       "language": "Rust",
-      "pushed_at": "2026-12-23T23:53:37Z",
+      "pushed_at": "2026-12-24T05:22:12Z",
       "updated_at": "2026-12-22T23:48:29Z"
-    },
-    {
-      "id": 1319670891,
-      "full_name": "qeude/Defi",
-      "html_url": "https://github.com/qeude/Defi",
-      "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
-      "stars": 375,
-      "forks": 30,
-      "language": "Swift",
-      "pushed_at": "2026-12-23T23:49:44Z",
-      "updated_at": "2026-12-23T23:03:13Z"
     },
     {
       "id": 1016255018,
@@ -125,52 +136,41 @@
       "stars": 341,
       "forks": 38,
       "language": "Python",
-      "pushed_at": "2026-12-23T23:56:04Z",
+      "pushed_at": "2026-12-24T05:22:42Z",
       "updated_at": "2026-12-23T11:14:07Z"
+    },
+    {
+      "id": 1312220956,
+      "full_name": "jchultarsky/mirador",
+      "html_url": "https://github.com/jchultarsky/mirador",
+      "description": "An opinionated personal dashboard for your terminal — world clocks, calendar and agenda, weather, tasks, notes, markets and live system metrics in a tab you leave open all day. Rust + ratatui.",
+      "stars": 334,
+      "forks": 31,
+      "language": "Rust",
+      "pushed_at": "2026-12-24T04:24:54Z",
+      "updated_at": "2026-12-22T23:25:32Z"
     },
     {
       "id": 1286830182,
       "full_name": "Loxonl/vPaste-desktop",
       "html_url": "https://github.com/Loxonl/vPaste-desktop",
       "description": "An open-source clipboard manager for Windows and macOS, with searchable history for text, images, links, colors, and files",
-      "stars": 282,
+      "stars": 286,
       "forks": 12,
       "language": "Rust",
-      "pushed_at": "2026-12-23T23:22:16Z",
-      "updated_at": "2026-12-23T23:40:25Z"
+      "pushed_at": "2026-12-24T05:09:59Z",
+      "updated_at": "2026-12-24T04:25:15Z"
     },
     {
-      "id": 1140929355,
-      "full_name": "krelltunez/dayGLANCE",
-      "html_url": "https://github.com/krelltunez/dayGLANCE",
-      "description": "Your day, at a glance",
-      "stars": 213,
-      "forks": 25,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-23T23:54:29Z",
-      "updated_at": "2026-12-23T08:16:13Z"
-    },
-    {
-      "id": 1195674112,
-      "full_name": "hadziqmtqn/erd-builder-pro",
-      "html_url": "https://github.com/hadziqmtqn/erd-builder-pro",
-      "description": "ERD Builder Pro is a database design and documentation tool for developers. Build ERDs, flowcharts, notes, and drawings — all in one workspace",
-      "stars": 210,
-      "forks": 42,
+      "id": 1165269890,
+      "full_name": "EvanZhang008/open-walnut",
+      "html_url": "https://github.com/EvanZhang008/open-walnut",
+      "description": "Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.",
+      "stars": 133,
+      "forks": 13,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T23:54:44Z",
-      "updated_at": "2026-12-21T20:46:07Z"
-    },
-    {
-      "id": 1428733883,
-      "full_name": "wrr-studio/Openbar",
-      "html_url": "https://github.com/wrr-studio/Openbar",
-      "description": "The Dynamic Island for your AI agents. Claude Code, Codex and more in your Mac's notch, plus a full menu bar toolkit.",
-      "stars": 185,
-      "forks": 21,
-      "language": "Swift",
-      "pushed_at": "2026-12-23T23:26:41Z",
-      "updated_at": "2026-12-23T23:18:03Z"
+      "pushed_at": "2026-12-24T05:21:51Z",
+      "updated_at": "2026-12-24T04:17:07Z"
     }
   ]
 }
