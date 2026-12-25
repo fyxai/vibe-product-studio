@@ -5,95 +5,117 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1551,
+  "total_found": 1553,
   "items": [
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 21524,
-      "forks": 1292,
+      "stars": 21849,
+      "forks": 1312,
       "language": "Rust",
-      "pushed_at": "2026-12-25T15:03:24Z",
-      "updated_at": "2026-12-25T15:27:57Z"
+      "pushed_at": "2026-12-25T21:05:19Z",
+      "updated_at": "2026-12-25T21:05:03Z"
     },
     {
-      "id": 418086942,
-      "full_name": "plainhub/plain-app",
-      "html_url": "https://github.com/plainhub/plain-app",
-      "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
-      "stars": 7474,
-      "forks": 473,
-      "language": "Kotlin",
-      "pushed_at": "2026-12-25T14:32:43Z",
-      "updated_at": "2026-12-25T14:48:51Z"
+      "id": 1110782890,
+      "full_name": "YishenTu/claudian",
+      "html_url": "https://github.com/YishenTu/claudian",
+      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+      "stars": 16380,
+      "forks": 1145,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-25T21:06:35Z",
+      "updated_at": "2026-12-25T21:03:12Z"
+    },
+    {
+      "id": 1418204810,
+      "full_name": "InukaAsith/TwinDesk",
+      "html_url": "https://github.com/InukaAsith/TwinDesk",
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "stars": 7840,
+      "forks": 676,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-25T20:45:51Z",
+      "updated_at": "2026-12-25T21:04:07Z"
+    },
+    {
+      "id": 1111978380,
+      "full_name": "dongdongbh/Mindwtr",
+      "html_url": "https://github.com/dongdongbh/Mindwtr",
+      "description": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
+      "stars": 2655,
+      "forks": 187,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-25T20:11:59Z",
+      "updated_at": "2026-12-25T20:30:03Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 2529,
-      "forks": 193,
+      "stars": 2563,
+      "forks": 196,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T15:16:27Z",
-      "updated_at": "2026-12-25T15:25:31Z"
+      "pushed_at": "2026-12-25T21:06:08Z",
+      "updated_at": "2026-12-25T20:53:18Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 2010,
-      "forks": 196,
+      "stars": 2014,
+      "forks": 197,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T15:26:56Z",
-      "updated_at": "2026-12-25T15:24:47Z"
+      "pushed_at": "2026-12-25T20:57:29Z",
+      "updated_at": "2026-12-25T19:18:16Z"
     },
     {
       "id": 1311664525,
       "full_name": "KitionAI/kition",
       "html_url": "https://github.com/KitionAI/kition",
       "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
-      "stars": 948,
+      "stars": 950,
       "forks": 65,
       "language": "Rust",
-      "pushed_at": "2026-12-25T14:34:14Z",
-      "updated_at": "2026-12-25T14:34:52Z"
+      "pushed_at": "2026-12-25T21:00:39Z",
+      "updated_at": "2026-12-25T20:08:37Z"
     },
     {
       "id": 1506789433,
       "full_name": "ConnorAILaurent/PawMuse",
       "html_url": "https://github.com/ConnorAILaurent/PawMuse",
       "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "stars": 687,
+      "stars": 699,
       "forks": 34,
       "language": "Unknown",
-      "pushed_at": "2026-12-25T14:29:52Z",
-      "updated_at": "2026-12-25T14:59:50Z"
+      "pushed_at": "2026-12-25T20:34:01Z",
+      "updated_at": "2026-12-25T21:06:11Z"
+    },
+    {
+      "id": 608333928,
+      "full_name": "DeepNotesApp/DeepNotes",
+      "html_url": "https://github.com/DeepNotesApp/DeepNotes",
+      "description": "End-to-end encrypted visual note-taking tool with deep page navigation. ",
+      "stars": 610,
+      "forks": 56,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-25T20:34:21Z",
+      "updated_at": "2026-12-24T19:41:48Z"
     },
     {
       "id": 1133241492,
       "full_name": "gnoviawan/troupe",
       "html_url": "https://github.com/gnoviawan/troupe",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 434,
+      "stars": 435,
       "forks": 81,
       "language": "Rust",
-      "pushed_at": "2026-12-25T15:28:07Z",
-      "updated_at": "2026-12-25T01:07:39Z"
-    },
-    {
-      "id": 1283466765,
-      "full_name": "Licoy/Quosparr",
-      "html_url": "https://github.com/Licoy/Quosparr",
-      "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
-      "stars": 352,
-      "forks": 29,
-      "language": "Go",
-      "pushed_at": "2026-12-25T14:46:31Z",
-      "updated_at": "2026-12-25T03:47:00Z"
+      "pushed_at": "2026-12-25T20:59:39Z",
+      "updated_at": "2026-12-25T20:46:16Z"
     },
     {
       "id": 1016255018,
@@ -103,74 +125,52 @@
       "stars": 341,
       "forks": 38,
       "language": "Python",
-      "pushed_at": "2026-12-25T15:28:28Z",
+      "pushed_at": "2026-12-25T21:01:34Z",
       "updated_at": "2026-12-23T11:14:07Z"
     },
     {
-      "id": 1481915615,
-      "full_name": "k7airos/PastePlus",
-      "html_url": "https://github.com/k7airos/PastePlus",
-      "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
-      "stars": 267,
+      "id": 1288180765,
+      "full_name": "KiwiCanopy/KiwiDesk",
+      "html_url": "https://github.com/KiwiCanopy/KiwiDesk",
+      "description": "Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility only, never SIP.",
+      "stars": 324,
+      "forks": 8,
+      "language": "Swift",
+      "pushed_at": "2026-12-25T20:45:46Z",
+      "updated_at": "2026-12-25T15:38:28Z"
+    },
+    {
+      "id": 1112879061,
+      "full_name": "majiayu000/spellbook",
+      "html_url": "https://github.com/majiayu000/spellbook",
+      "description": "Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.",
+      "stars": 310,
+      "forks": 36,
+      "language": "Python",
+      "pushed_at": "2026-12-25T20:26:32Z",
+      "updated_at": "2026-12-20T10:00:57Z"
+    },
+    {
+      "id": 1264434310,
+      "full_name": "Changan-Su/Forsion",
+      "html_url": "https://github.com/Changan-Su/Forsion",
+      "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
+      "stars": 241,
+      "forks": 3,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-25T21:04:17Z",
+      "updated_at": "2026-12-25T17:28:26Z"
+    },
+    {
+      "id": 1428733883,
+      "full_name": "wrr-studio/Openbar",
+      "html_url": "https://github.com/wrr-studio/Openbar",
+      "description": "The Dynamic Island for your AI agents. Claude Code, Codex and more in your Mac's notch, plus a full menu bar toolkit.",
+      "stars": 203,
       "forks": 24,
       "language": "Swift",
-      "pushed_at": "2026-12-25T15:03:52Z",
-      "updated_at": "2026-12-25T12:35:04Z"
-    },
-    {
-      "id": 1161274003,
-      "full_name": "saurabhav88/EnviousWispr",
-      "html_url": "https://github.com/saurabhav88/EnviousWispr",
-      "description": "Free, open-source macOS dictation and bot-free meeting notes on Apple Silicon, with sub-second local transcription and no subscription.",
-      "stars": 266,
-      "forks": 22,
-      "language": "Swift",
-      "pushed_at": "2026-12-25T15:15:03Z",
-      "updated_at": "2026-12-25T11:40:45Z"
-    },
-    {
-      "id": 1280789793,
-      "full_name": "momenbasel/pesty",
-      "html_url": "https://github.com/momenbasel/pesty",
-      "description": "Free, open-source clipboard manager for macOS  a native Paste app alternative with color-coded history, pinboards, search & keyboard paste. Signed, notarized, Homebrew.",
-      "stars": 220,
-      "forks": 36,
-      "language": "Swift",
-      "pushed_at": "2026-12-25T15:18:59Z",
-      "updated_at": "2026-12-25T06:58:37Z"
-    },
-    {
-      "id": 1140929355,
-      "full_name": "krelltunez/dayGLANCE",
-      "html_url": "https://github.com/krelltunez/dayGLANCE",
-      "description": "Your day, at a glance",
-      "stars": 214,
-      "forks": 26,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-25T14:33:56Z",
-      "updated_at": "2026-12-25T01:01:33Z"
-    },
-    {
-      "id": 1491363123,
-      "full_name": "devxdh/tokrim",
-      "html_url": "https://github.com/devxdh/tokrim",
-      "description": "CLI proxy that cuts up to 92% of LLM token waste on remote and local CLI tools. Built in Rust.",
-      "stars": 104,
-      "forks": 7,
-      "language": "Rust",
-      "pushed_at": "2026-12-25T15:23:42Z",
-      "updated_at": "2026-12-25T14:21:27Z"
-    },
-    {
-      "id": 1447699702,
-      "full_name": "doyuli/sotto",
-      "html_url": "https://github.com/doyuli/sotto",
-      "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-      "stars": 90,
-      "forks": 10,
-      "language": "Go",
-      "pushed_at": "2026-12-25T15:05:25Z",
-      "updated_at": "2026-12-25T15:19:38Z"
+      "pushed_at": "2026-12-25T21:05:03Z",
+      "updated_at": "2026-12-25T20:18:28Z"
     }
   ]
 }
