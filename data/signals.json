@@ -8,81 +8,92 @@
   "total_found": 1558,
   "items": [
     {
-      "id": 78243781,
-      "full_name": "super-productivity/super-productivity",
-      "html_url": "https://github.com/super-productivity/super-productivity",
-      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
-      "stars": 24956,
-      "forks": 2513,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-26T19:23:47Z",
-      "updated_at": "2026-12-26T19:10:29Z"
-    },
-    {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 23048,
-      "forks": 1383,
+      "stars": 23232,
+      "forks": 1394,
       "language": "Rust",
-      "pushed_at": "2026-12-26T19:55:25Z",
-      "updated_at": "2026-12-26T19:55:04Z"
+      "pushed_at": "2026-12-26T23:24:07Z",
+      "updated_at": "2026-12-26T23:24:34Z"
     },
     {
-      "id": 1110782890,
-      "full_name": "YishenTu/claudian",
-      "html_url": "https://github.com/YishenTu/claudian",
-      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16389,
-      "forks": 1145,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-26T19:19:28Z",
-      "updated_at": "2026-12-26T19:11:00Z"
+      "id": 57224308,
+      "full_name": "ActivityWatch/activitywatch",
+      "html_url": "https://github.com/ActivityWatch/activitywatch",
+      "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+      "stars": 20222,
+      "forks": 1140,
+      "language": "Python",
+      "pushed_at": "2026-12-26T22:25:55Z",
+      "updated_at": "2026-12-26T23:19:21Z"
     },
     {
       "id": 11512043,
       "full_name": "tasks/tasks",
       "html_url": "https://github.com/tasks/tasks",
       "description": "Bringing Astrid Tasks back from the dead",
-      "stars": 5910,
-      "forks": 702,
+      "stars": 5911,
+      "forks": 703,
       "language": "Kotlin",
-      "pushed_at": "2026-12-26T18:42:18Z",
-      "updated_at": "2026-12-26T13:51:59Z"
+      "pushed_at": "2026-12-26T23:10:41Z",
+      "updated_at": "2026-12-26T23:17:28Z"
     },
     {
-      "id": 1427352205,
-      "full_name": "KettuAI/Kettu",
-      "html_url": "https://github.com/KettuAI/Kettu",
-      "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 2749,
-      "forks": 205,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-26T19:55:04Z",
-      "updated_at": "2026-12-26T19:45:25Z"
+      "id": 10671623,
+      "full_name": "aardappel/treesheets",
+      "html_url": "https://github.com/aardappel/treesheets",
+      "description": "Hierarchical spreadsheet: a free-form data organizer that replaces outliners, mind maps and spreadsheets.",
+      "stars": 3247,
+      "forks": 230,
+      "language": "C++",
+      "pushed_at": "2026-12-26T22:28:30Z",
+      "updated_at": "2026-12-25T20:34:41Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 2050,
-      "forks": 198,
+      "stars": 2058,
+      "forks": 200,
       "language": "TypeScript",
-      "pushed_at": "2026-12-26T19:38:09Z",
-      "updated_at": "2026-12-26T19:51:43Z"
+      "pushed_at": "2026-12-26T23:10:10Z",
+      "updated_at": "2026-12-26T23:18:19Z"
     },
     {
-      "id": 1148683593,
-      "full_name": "eval-exec/neomacs",
-      "html_url": "https://github.com/eval-exec/neomacs",
-      "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 2014,
-      "forks": 94,
+      "id": 1465885819,
+      "full_name": "nimbra-mail/desktop",
+      "html_url": "https://github.com/nimbra-mail/desktop",
+      "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+      "stars": 1543,
+      "forks": 104,
       "language": "Rust",
-      "pushed_at": "2026-12-26T19:49:58Z",
-      "updated_at": "2026-12-26T19:41:42Z"
+      "pushed_at": "2026-12-26T22:30:10Z",
+      "updated_at": "2026-12-26T22:47:13Z"
+    },
+    {
+      "id": 1311664525,
+      "full_name": "KitionAI/kition",
+      "html_url": "https://github.com/KitionAI/kition",
+      "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+      "stars": 961,
+      "forks": 66,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T23:10:25Z",
+      "updated_at": "2026-12-26T23:07:56Z"
+    },
+    {
+      "id": 670118185,
+      "full_name": "zhugecaomao/ALTRun",
+      "html_url": "https://github.com/zhugecaomao/ALTRun",
+      "description": "A lightweight, open-source Alfred-style launcher for Windows.",
+      "stars": 528,
+      "forks": 23,
+      "language": "AutoHotkey",
+      "pushed_at": "2026-12-26T23:23:45Z",
+      "updated_at": "2026-12-26T18:46:35Z"
     },
     {
       "id": 1319670891,
@@ -92,19 +103,8 @@
       "stars": 415,
       "forks": 32,
       "language": "Swift",
-      "pushed_at": "2026-12-26T19:26:06Z",
+      "pushed_at": "2026-12-26T23:24:19Z",
       "updated_at": "2026-12-26T12:27:56Z"
-    },
-    {
-      "id": 1221180063,
-      "full_name": "coco-research/coco",
-      "html_url": "https://github.com/coco-research/coco",
-      "description": "Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex and other AI coding tools.",
-      "stars": 412,
-      "forks": 30,
-      "language": "Python",
-      "pushed_at": "2026-12-26T19:46:31Z",
-      "updated_at": "2026-12-26T12:05:40Z"
     },
     {
       "id": 1016255018,
@@ -114,7 +114,7 @@
       "stars": 342,
       "forks": 38,
       "language": "Python",
-      "pushed_at": "2026-12-26T19:53:51Z",
+      "pushed_at": "2026-12-26T23:19:10Z",
       "updated_at": "2026-12-26T10:07:45Z"
     },
     {
@@ -125,7 +125,7 @@
       "stars": 325,
       "forks": 9,
       "language": "Swift",
-      "pushed_at": "2026-12-26T19:33:29Z",
+      "pushed_at": "2026-12-26T23:13:16Z",
       "updated_at": "2026-12-26T17:51:57Z"
     },
     {
@@ -136,7 +136,7 @@
       "stars": 310,
       "forks": 36,
       "language": "Python",
-      "pushed_at": "2026-12-26T19:24:24Z",
+      "pushed_at": "2026-12-26T22:23:07Z",
       "updated_at": "2026-12-20T10:00:57Z"
     },
     {
@@ -147,30 +147,30 @@
       "stars": 241,
       "forks": 3,
       "language": "TypeScript",
-      "pushed_at": "2026-12-26T19:50:55Z",
+      "pushed_at": "2026-12-26T23:24:33Z",
       "updated_at": "2026-12-25T17:28:26Z"
     },
     {
-      "id": 1020989451,
-      "full_name": "RaphaelRegnier/vibe-annotations",
-      "html_url": "https://github.com/RaphaelRegnier/vibe-annotations",
-      "description": "AI-powered annotations for localhost development. Create visual feedback on your apps and let AI coding agents automatically implement fixes via MCP integration.",
-      "stars": 220,
-      "forks": 32,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-26T19:01:48Z",
-      "updated_at": "2026-12-26T06:30:55Z"
+      "id": 1073368386,
+      "full_name": "kanban-rs/kanban",
+      "html_url": "https://github.com/kanban-rs/kanban",
+      "description": "Terminal based project management",
+      "stars": 203,
+      "forks": 12,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T22:36:32Z",
+      "updated_at": "2026-12-23T14:42:40Z"
     },
     {
-      "id": 1206500150,
-      "full_name": "krelltunez/lifeGLANCE",
-      "html_url": "https://github.com/krelltunez/lifeGLANCE",
-      "description": "Your life, at a glance",
-      "stars": 165,
-      "forks": 13,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-26T18:55:01Z",
-      "updated_at": "2026-12-16T07:03:17Z"
+      "id": 1151685538,
+      "full_name": "uhs-robert/hyprvim",
+      "html_url": "https://github.com/uhs-robert/hyprvim",
+      "description": "⌨️🪟 Vim keybind system for Hyprland with a Which-Key HUD; brings Vim motions globally to... GUI-land.",
+      "stars": 118,
+      "forks": 2,
+      "language": "Lua",
+      "pushed_at": "2026-12-26T23:03:07Z",
+      "updated_at": "2026-12-16T15:34:15Z"
     }
   ]
 }
