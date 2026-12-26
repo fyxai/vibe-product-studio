@@ -5,139 +5,84 @@
     "type": "github-search",
     "query": "topic:productivity stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 1553,
+  "total_found": 1555,
   "items": [
     {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 21849,
-      "forks": 1312,
+      "stars": 22199,
+      "forks": 1327,
       "language": "Rust",
-      "pushed_at": "2026-12-25T21:05:19Z",
-      "updated_at": "2026-12-25T21:05:03Z"
+      "pushed_at": "2026-12-26T04:30:05Z",
+      "updated_at": "2026-12-26T04:40:55Z"
     },
     {
       "id": 1110782890,
       "full_name": "YishenTu/claudian",
       "html_url": "https://github.com/YishenTu/claudian",
       "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16380,
+      "stars": 16382,
       "forks": 1145,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T21:06:35Z",
-      "updated_at": "2026-12-25T21:03:12Z"
+      "pushed_at": "2026-12-26T04:00:00Z",
+      "updated_at": "2026-12-26T04:22:42Z"
     },
     {
-      "id": 1418204810,
-      "full_name": "InukaAsith/TwinDesk",
-      "html_url": "https://github.com/InukaAsith/TwinDesk",
-      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-      "stars": 7840,
-      "forks": 676,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-25T20:45:51Z",
-      "updated_at": "2026-12-25T21:04:07Z"
-    },
-    {
-      "id": 1111978380,
-      "full_name": "dongdongbh/Mindwtr",
-      "html_url": "https://github.com/dongdongbh/Mindwtr",
-      "description": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
-      "stars": 2655,
-      "forks": 187,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-25T20:11:59Z",
-      "updated_at": "2026-12-25T20:30:03Z"
+      "id": 939207877,
+      "full_name": "mg-chao/snow-shot",
+      "html_url": "https://github.com/mg-chao/snow-shot",
+      "description": "A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
+      "stars": 9342,
+      "forks": 634,
+      "language": "C++",
+      "pushed_at": "2026-12-26T04:04:55Z",
+      "updated_at": "2026-12-26T04:17:35Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 2563,
-      "forks": 196,
+      "stars": 2595,
+      "forks": 199,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T21:06:08Z",
-      "updated_at": "2026-12-25T20:53:18Z"
+      "pushed_at": "2026-12-26T03:55:47Z",
+      "updated_at": "2026-12-26T04:32:00Z"
     },
     {
-      "id": 1412617976,
-      "full_name": "OpenTodoApp/OpenTodo",
-      "html_url": "https://github.com/OpenTodoApp/OpenTodo",
-      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 2014,
-      "forks": 197,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-25T20:57:29Z",
-      "updated_at": "2026-12-25T19:18:16Z"
-    },
-    {
-      "id": 1311664525,
-      "full_name": "KitionAI/kition",
-      "html_url": "https://github.com/KitionAI/kition",
-      "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
-      "stars": 950,
-      "forks": 65,
+      "id": 1148683593,
+      "full_name": "eval-exec/neomacs",
+      "html_url": "https://github.com/eval-exec/neomacs",
+      "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
+      "stars": 2011,
+      "forks": 93,
       "language": "Rust",
-      "pushed_at": "2026-12-25T21:00:39Z",
-      "updated_at": "2026-12-25T20:08:37Z"
+      "pushed_at": "2026-12-26T04:38:19Z",
+      "updated_at": "2026-12-26T01:56:06Z"
     },
     {
-      "id": 1506789433,
-      "full_name": "ConnorAILaurent/PawMuse",
-      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
-      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "stars": 699,
-      "forks": 34,
-      "language": "Unknown",
-      "pushed_at": "2026-12-25T20:34:01Z",
-      "updated_at": "2026-12-25T21:06:11Z"
+      "id": 195219873,
+      "full_name": "leafOfTree/WindowTabs",
+      "html_url": "https://github.com/leafOfTree/WindowTabs",
+      "description": "Browser-style tabs for your desktop windows.",
+      "stars": 1080,
+      "forks": 96,
+      "language": "F#",
+      "pushed_at": "2026-12-26T03:54:05Z",
+      "updated_at": "2026-12-25T09:42:44Z"
     },
     {
-      "id": 608333928,
-      "full_name": "DeepNotesApp/DeepNotes",
-      "html_url": "https://github.com/DeepNotesApp/DeepNotes",
-      "description": "End-to-end encrypted visual note-taking tool with deep page navigation. ",
-      "stars": 610,
-      "forks": 56,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-25T20:34:21Z",
-      "updated_at": "2026-12-24T19:41:48Z"
-    },
-    {
-      "id": 1133241492,
-      "full_name": "gnoviawan/troupe",
-      "html_url": "https://github.com/gnoviawan/troupe",
-      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 435,
-      "forks": 81,
-      "language": "Rust",
-      "pushed_at": "2026-12-25T20:59:39Z",
-      "updated_at": "2026-12-25T20:46:16Z"
-    },
-    {
-      "id": 1016255018,
-      "full_name": "theexperiencecompany/gaia",
-      "html_url": "https://github.com/theexperiencecompany/gaia",
-      "description": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, WhatsApp or Telegram. Bring your own model or run Ollama.",
-      "stars": 341,
-      "forks": 38,
-      "language": "Python",
-      "pushed_at": "2026-12-25T21:01:34Z",
-      "updated_at": "2026-12-23T11:14:07Z"
-    },
-    {
-      "id": 1288180765,
-      "full_name": "KiwiCanopy/KiwiDesk",
-      "html_url": "https://github.com/KiwiCanopy/KiwiDesk",
-      "description": "Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility only, never SIP.",
-      "stars": 324,
-      "forks": 8,
+      "id": 1332399543,
+      "full_name": "JiangNanGenius/floe-agent",
+      "html_url": "https://github.com/JiangNanGenius/floe-agent",
+      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+      "stars": 596,
+      "forks": 83,
       "language": "Swift",
-      "pushed_at": "2026-12-25T20:45:46Z",
-      "updated_at": "2026-12-25T15:38:28Z"
+      "pushed_at": "2026-12-26T03:50:01Z",
+      "updated_at": "2026-12-26T04:04:50Z"
     },
     {
       "id": 1112879061,
@@ -147,7 +92,7 @@
       "stars": 310,
       "forks": 36,
       "language": "Python",
-      "pushed_at": "2026-12-25T20:26:32Z",
+      "pushed_at": "2026-12-26T04:20:21Z",
       "updated_at": "2026-12-20T10:00:57Z"
     },
     {
@@ -158,19 +103,74 @@
       "stars": 241,
       "forks": 3,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T21:04:17Z",
+      "pushed_at": "2026-12-26T04:34:22Z",
       "updated_at": "2026-12-25T17:28:26Z"
     },
     {
-      "id": 1428733883,
-      "full_name": "wrr-studio/Openbar",
-      "html_url": "https://github.com/wrr-studio/Openbar",
-      "description": "The Dynamic Island for your AI agents. Claude Code, Codex and more in your Mac's notch, plus a full menu bar toolkit.",
-      "stars": 203,
-      "forks": 24,
+      "id": 283497897,
+      "full_name": "standard-software/WindowTabs",
+      "html_url": "https://github.com/standard-software/WindowTabs",
+      "description": "Browser-style tabbed window management for Windows. Actively maintained fork - 16 languages, window snapping, workspaces, per-monitor DPI.",
+      "stars": 238,
+      "forks": 29,
+      "language": "F#",
+      "pushed_at": "2026-12-26T03:41:25Z",
+      "updated_at": "2026-12-26T02:34:25Z"
+    },
+    {
+      "id": 1288827571,
+      "full_name": "FileMintApp/FileMint",
+      "html_url": "https://github.com/FileMintApp/FileMint",
+      "description": "Native macOS Finder extension: create a new file from the right-click menu, use templates, batch rename, verify checksums, compress images and run OCR. Mac 右键新建文件、模板、批量重命名、校验、图片压缩与 OCR。",
+      "stars": 199,
+      "forks": 12,
       "language": "Swift",
-      "pushed_at": "2026-12-25T21:05:03Z",
-      "updated_at": "2026-12-25T20:18:28Z"
+      "pushed_at": "2026-12-26T04:31:51Z",
+      "updated_at": "2026-12-25T02:38:56Z"
+    },
+    {
+      "id": 1165269890,
+      "full_name": "EvanZhang008/open-walnut",
+      "html_url": "https://github.com/EvanZhang008/open-walnut",
+      "description": "Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.",
+      "stars": 134,
+      "forks": 13,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-26T04:37:35Z",
+      "updated_at": "2026-12-25T21:24:18Z"
+    },
+    {
+      "id": 1241977003,
+      "full_name": "futuregene/future-os",
+      "html_url": "https://github.com/futuregene/future-os",
+      "description": "One AI agent, everywhere you work — terminal, desktop, mobile, and your chat apps. Rust core.",
+      "stars": 124,
+      "forks": 16,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T04:37:18Z",
+      "updated_at": "2026-12-22T16:32:34Z"
+    },
+    {
+      "id": 1491363123,
+      "full_name": "devxdh/tokrim",
+      "html_url": "https://github.com/devxdh/tokrim",
+      "description": "Trims wasted terminal output for AI coding agents to save tokens, lower costs, and keep context clean without losing accuracy.",
+      "stars": 108,
+      "forks": 7,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T04:40:55Z",
+      "updated_at": "2026-12-26T04:37:14Z"
+    },
+    {
+      "id": 1507162747,
+      "full_name": "COPPSARY/skylight",
+      "html_url": "https://github.com/COPPSARY/skylight",
+      "description": "A lightweight Dynamic Island for Windows, macOS and Linux (including KDE Plasma). Music, synced lyrics, AI usage limits, calls, to-dos and a focus timer. Built in Rust. 💙",
+      "stars": 96,
+      "forks": 13,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T03:52:34Z",
+      "updated_at": "2026-12-26T04:31:58Z"
     }
   ]
 }
