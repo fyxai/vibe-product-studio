@@ -8,125 +8,136 @@
   "total_found": 1621,
   "items": [
     {
-      "id": 1136590548,
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 332886,
-      "forks": 48423,
-      "language": "JavaScript",
-      "pushed_at": "2027-01-01T11:52:44Z",
-      "updated_at": "2027-01-01T12:09:01Z"
-    },
-    {
       "id": 1449695486,
       "full_name": "gelenmedya/rustyfiles",
       "html_url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 28633,
-      "forks": 1769,
+      "stars": 28960,
+      "forks": 1793,
       "language": "Rust",
-      "pushed_at": "2027-01-01T12:01:11Z",
-      "updated_at": "2027-01-01T12:10:20Z"
+      "pushed_at": "2027-01-01T21:43:12Z",
+      "updated_at": "2027-01-01T21:56:21Z"
     },
     {
-      "id": 1110782890,
-      "full_name": "YishenTu/claudian",
-      "html_url": "https://github.com/YishenTu/claudian",
-      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16456,
-      "forks": 1152,
-      "language": "TypeScript",
-      "pushed_at": "2027-01-01T11:17:18Z",
-      "updated_at": "2027-01-01T11:47:37Z"
+      "id": 1418204810,
+      "full_name": "InukaAsith/TwinDesk",
+      "html_url": "https://github.com/InukaAsith/TwinDesk",
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "stars": 8767,
+      "forks": 746,
+      "language": "JavaScript",
+      "pushed_at": "2027-01-01T21:37:10Z",
+      "updated_at": "2027-01-01T21:27:30Z"
     },
     {
-      "id": 939207877,
-      "full_name": "mg-chao/snow-shot",
-      "html_url": "https://github.com/mg-chao/snow-shot",
-      "description": "A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
-      "stars": 9843,
-      "forks": 655,
-      "language": "C++",
-      "pushed_at": "2027-01-01T11:38:27Z",
-      "updated_at": "2027-01-01T12:02:32Z"
+      "id": 418086942,
+      "full_name": "plainhub/plain-app",
+      "html_url": "https://github.com/plainhub/plain-app",
+      "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+      "stars": 7538,
+      "forks": 474,
+      "language": "Kotlin",
+      "pushed_at": "2027-01-01T20:52:44Z",
+      "updated_at": "2027-01-01T21:29:34Z"
     },
     {
-      "id": 314995099,
-      "full_name": "ankitpokhrel/jira-cli",
-      "html_url": "https://github.com/ankitpokhrel/jira-cli",
-      "description": "🔥 Feature-rich interactive Jira command line.",
-      "stars": 6125,
-      "forks": 454,
-      "language": "Go",
-      "pushed_at": "2027-01-01T11:58:11Z",
-      "updated_at": "2027-01-01T11:56:42Z"
+      "id": 177860947,
+      "full_name": "Volmarg/personal-management-system",
+      "html_url": "https://github.com/Volmarg/personal-management-system",
+      "description": "Your web application for managing personal data.",
+      "stars": 4226,
+      "forks": 347,
+      "language": "PHP",
+      "pushed_at": "2027-01-01T20:50:11Z",
+      "updated_at": "2027-01-01T17:35:03Z"
     },
     {
       "id": 1427352205,
       "full_name": "KettuAI/Kettu",
       "html_url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 4099,
-      "forks": 334,
+      "stars": 4163,
+      "forks": 340,
       "language": "TypeScript",
-      "pushed_at": "2027-01-01T12:06:02Z",
-      "updated_at": "2027-01-01T12:09:10Z"
+      "pushed_at": "2027-01-01T21:57:24Z",
+      "updated_at": "2027-01-01T21:18:41Z"
     },
     {
-      "id": 1443805845,
-      "full_name": "Renly1994/xiaotang-daozai",
-      "html_url": "https://github.com/Renly1994/xiaotang-daozai",
-      "description": "岛仔 Daozai｜免费开源的 Windows 桌面灵动岛。看歌词、收消息、复制邮件验证码，把文件拖到岛上暂存。工作台整合日程和待办，还能常驻显示设备电量、系统性能和 AI 额度。支持任务栏停靠、动态皮肤和插件集市。",
-      "stars": 3056,
-      "forks": 428,
+      "id": 1486826869,
+      "full_name": "Rover1218/PixelPerch",
+      "html_url": "https://github.com/Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "stars": 3343,
+      "forks": 311,
       "language": "Rust",
-      "pushed_at": "2027-01-01T11:49:14Z",
-      "updated_at": "2027-01-01T12:00:12Z"
+      "pushed_at": "2027-01-01T21:14:20Z",
+      "updated_at": "2027-01-01T21:25:49Z"
+    },
+    {
+      "id": 993148803,
+      "full_name": "Dpro-at/Girru",
+      "html_url": "https://github.com/Dpro-at/Girru",
+      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
+      "stars": 3159,
+      "forks": 177,
+      "language": "TypeScript",
+      "pushed_at": "2027-01-01T20:52:10Z",
+      "updated_at": "2027-01-01T19:35:34Z"
     },
     {
       "id": 1412617976,
       "full_name": "OpenTodoApp/OpenTodo",
       "html_url": "https://github.com/OpenTodoApp/OpenTodo",
       "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
-      "stars": 2251,
+      "stars": 2281,
       "forks": 225,
       "language": "TypeScript",
-      "pushed_at": "2027-01-01T11:49:54Z",
-      "updated_at": "2027-01-01T12:09:26Z"
+      "pushed_at": "2027-01-01T21:45:14Z",
+      "updated_at": "2027-01-01T21:35:14Z"
     },
     {
-      "id": 1148683593,
-      "full_name": "eval-exec/neomacs",
-      "html_url": "https://github.com/eval-exec/neomacs",
-      "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 2034,
-      "forks": 101,
-      "language": "Rust",
-      "pushed_at": "2027-01-01T12:04:34Z",
-      "updated_at": "2027-01-01T11:00:59Z"
+      "id": 1144946140,
+      "full_name": "mohitagw15856/pm-claude-skills",
+      "html_url": "https://github.com/mohitagw15856/pm-claude-skills",
+      "description": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+      "stars": 1776,
+      "forks": 323,
+      "language": "HTML",
+      "pushed_at": "2027-01-01T21:09:09Z",
+      "updated_at": "2027-01-01T19:58:28Z"
     },
     {
       "id": 1513759930,
       "full_name": "iagoesteevezz/toysRust",
       "html_url": "https://github.com/iagoesteevezz/toysRust",
       "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
-      "stars": 483,
-      "forks": 11,
+      "stars": 959,
+      "forks": 30,
       "language": "Rust",
-      "pushed_at": "2027-01-01T12:07:35Z",
-      "updated_at": "2027-01-01T12:10:15Z"
+      "pushed_at": "2027-01-01T21:56:59Z",
+      "updated_at": "2027-01-01T21:43:45Z"
+    },
+    {
+      "id": 846156986,
+      "full_name": "GeorgeClensy/Escape-Launcher",
+      "html_url": "https://github.com/GeorgeClensy/Escape-Launcher",
+      "description": "A minimalist android launcher to help you quit your phone addiction",
+      "stars": 509,
+      "forks": 65,
+      "language": "Kotlin",
+      "pushed_at": "2027-01-01T21:54:04Z",
+      "updated_at": "2027-01-01T20:17:09Z"
     },
     {
       "id": 1133241492,
       "full_name": "gnoviawan/troupe",
       "html_url": "https://github.com/gnoviawan/troupe",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "stars": 458,
-      "forks": 84,
+      "stars": 463,
+      "forks": 85,
       "language": "Rust",
-      "pushed_at": "2027-01-01T12:04:16Z",
-      "updated_at": "2027-01-01T11:14:30Z"
+      "pushed_at": "2027-01-01T21:57:14Z",
+      "updated_at": "2027-01-01T21:30:51Z"
     },
     {
       "id": 1288180765,
@@ -136,19 +147,19 @@
       "stars": 326,
       "forks": 8,
       "language": "Swift",
-      "pushed_at": "2027-01-01T12:01:18Z",
+      "pushed_at": "2027-01-01T21:05:18Z",
       "updated_at": "2026-12-30T00:42:39Z"
     },
     {
-      "id": 1471857202,
-      "full_name": "rahul-codes-insta/better-tab",
-      "html_url": "https://github.com/rahul-codes-insta/better-tab",
-      "description": "BetterTab: a calm, TV-style new tab for Chrome with an app dock, smart search, widgets (to-do, world clock, app folders, Pinterest), Keep watching and 3D wallpapers.",
-      "stars": 168,
-      "forks": 27,
-      "language": "JavaScript",
-      "pushed_at": "2027-01-01T11:50:25Z",
-      "updated_at": "2027-01-01T11:53:04Z"
+      "id": 1445188591,
+      "full_name": "leafen-org/leafen",
+      "html_url": "https://github.com/leafen-org/leafen",
+      "description": "Leafen Pages: the open-source Notion alternative. Made to let you bring what you have in Notion and keep using it the way you do now. Every feature free.",
+      "stars": 216,
+      "forks": 9,
+      "language": "Go",
+      "pushed_at": "2027-01-01T21:06:24Z",
+      "updated_at": "2027-01-01T21:32:40Z"
     },
     {
       "id": 1165269890,
@@ -158,19 +169,8 @@
       "stars": 134,
       "forks": 13,
       "language": "TypeScript",
-      "pushed_at": "2027-01-01T12:09:41Z",
+      "pushed_at": "2027-01-01T21:51:52Z",
       "updated_at": "2026-12-25T21:24:18Z"
-    },
-    {
-      "id": 1411157687,
-      "full_name": "Niall-Young/Asky",
-      "html_url": "https://github.com/Niall-Young/Asky",
-      "description": "一款专用于增强 spotlight 的 AI 增强桌面 agent 产品",
-      "stars": 102,
-      "forks": 6,
-      "language": "Swift",
-      "pushed_at": "2027-01-01T11:27:26Z",
-      "updated_at": "2027-01-01T11:35:37Z"
     }
   ]
 }
